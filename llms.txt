@@ -1,0 +1,43 @@
+# Brand Monk Academy — AI-Integrated Data Science Program
+
+> Brand Monk Academy offers an industry-led, project-based 3-month AI-Integrated Data Science Program in Online and Offline modes (campuses in Coimbatore and Chennai). Students work on practical project assignments from Day 1, build 4–5 project experiences across SQL, Excel, Power BI, Python, Mathematics & Statistics, Machine Learning, and AI-powered application integration, and receive a Course Completion Certificate and Project Experience Certificate upon successful completion.
+
+## Program Snapshot
+- **Program Name:** AI-Integrated Data Science
+- **Provider:** Brand Monk Academy (founded 2018; 1L+ learners across all programs; 80,000+ classroom training hours; 4.8/5 Google rating across 750+ reviews; 150+ hiring partners)
+- **Leadership & Mentorship:** Brandmonk leadership (Arun Brandmonk — Founder, Brandmonk; Ajeeth — CEO & Co-Founder, Brand Monk Academy; Arvind P — Vice President, Startup TN)
+- **Duration:** 3 Months (12 Weeks)
+- **Maximum Cohort Size:** 25 Students
+- **Learning Modes:** Online & Offline (Coimbatore: R.S. Puram; Chennai: Valasaravakkam)
+- **Schedules:**
+  - Weekday Batch: Monday to Friday, 2 Hours per Day
+  - Weekend Batch: Saturday, 11:00 AM – 4:00 PM (5 Hours per Week)
+- **Program Fee:** ₹50,000 (One-time payment, split payment options, and Bajaj Finance EMI options across 3, 6, 10, or 12 months subject to eligibility and applicable terms)
+- **Project Experiences:** 4–5 project experiences with team and individual exposure
+- **Certificates:** Course Completion Certificate and Project Experience Certificate upon successful completion
+- **Admissions Phone / WhatsApp:** +91 93428 37194
+
+## 9-Module Curriculum Overview
+1. **Module 01 — SQL: Database Management:** SQL fundamentals, DDL/DML/DQL, aggregate functions, constraints and keys, joins, subqueries, advanced functions, window functions, CTEs, PIVOT/UNPIVOT.
+2. **Module 02 — Excel: Data Analysis:** Functions and formulas, lookup and conditional functions, pivot tables, charts and visualisation, data cleaning, introduction to Macros.
+3. **Module 03 — Power BI: Business Intelligence:** ETL concepts, Power Query, data transformation, data modelling, DAX, advanced calculations, dashboard/report development, advanced visualisations (plus supplementary overview of Tableau and Looker Studio).
+4. **Module 04 — Python: Programming Fundamentals:** Python basics, data structures, functions, lambda, exception & file handling, OOP, SQL database integration, AI-assisted coding and debugging.
+5. **Module 05 — Python Libraries for Data Analysis:** NumPy, Pandas, Matplotlib, Seaborn, data cleaning, EDA, data visualisation, storytelling, business interpretation.
+6. **Module 06 — Mathematics, Statistics & Probability:** Linear algebra, calculus, optimisation basics, descriptive & inferential statistics, sampling, hypothesis testing, probability distributions, conditional probability, covariance & correlation.
+7. **Module 07 — Data Science & Machine Learning Foundations:** Data Analytics vs Data Science vs ML, AI vs ML vs Deep Learning, structured/unstructured data, ML workflow, business problem definition, preprocessing, feature engineering, train/test splits.
+8. **Module 08 — Machine Learning: Model Development:** Supervised Learning (Linear, Multiple, Polynomial, Logistic Regression, Decision Trees, Random Forest, KNN), Unsupervised Learning (K-Means Clustering), model evaluation metrics, confusion matrix, overfitting/underfitting, model interpretation, basic Neural Networks.
+9. **Module 09 — AI-Powered Application Development & Integration:** Exploring pre-built AI/ML models and industry AI solutions, selecting suitable models, AI-assisted frontend development (Vibe Coding), Python backend (Flask / FastAPI), API integration, connecting models to applications, testing, deployment, documentation, and Git/GitHub portfolio presentation.
+
+## 12-Week Roadmap
+- **Weeks 1–3:** SQL, Excel, Power BI
+- **Weeks 4–5:** Python fundamentals and Python libraries
+- **Week 6:** EDA, visualisation and statistics
+- **Week 7:** Mathematics, statistics and probability
+- **Weeks 8–10:** Machine Learning and model development
+- **Weeks 11–12:** AI-powered application development and integration
+*(Project activities and AI-assisted learning run throughout the 3-month program.)*
+
+## Campuses & Contact
+- **Coimbatore Campus:** 2nd Floor, Door 24, E Venkatasamy Rd, R.S. Puram, Coimbatore, Tamil Nadu 641002
+- **Chennai Campus:** 3rd Floor, 1, Prakasam Road, Arcot Rd, Valasaravakkam, Chennai, Tamil Nadu 600087
+- **Phone / WhatsApp:** +91 93428 37194 (Mon–Sat, 9 AM – 8 PM IST)

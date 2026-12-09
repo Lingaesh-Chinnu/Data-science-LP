@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://brandmonkacademy.com/ai-integrated-data-science/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://brandmonkacademy.com/assets/brand-monk-academy.png</image:loc>
+      <image:title>Brand Monk Academy — AI-Integrated Data Science Program</image:title>
+      <image:caption>Industry-led, project-based 3-month AI-Integrated Data Science Program by Brand Monk Academy</image:caption>
+    </image:image>
+  </url>
+</urlset>

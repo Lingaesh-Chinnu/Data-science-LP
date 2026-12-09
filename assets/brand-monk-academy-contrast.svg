@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 116" role="img" aria-labelledby="title">
+  <title id="title">Brand Monk Academy</title>
+  <g font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-weight="800">
+    <text x="4" y="42" fill="#FFFFFF" font-size="35" letter-spacing="1">BRAND</text>
+    <text x="4" y="82" fill="#FFFFFF" font-size="38" letter-spacing="1">M</text>
+    <circle cx="52" cy="69" r="15" fill="none" stroke="#FFB020" stroke-width="7"/>
+    <circle cx="52" cy="69" r="4" fill="#FFB020"/>
+    <text x="73" y="82" fill="#FFFFFF" font-size="38" letter-spacing="1">NK</text>
+    <path d="M4 94h254" stroke="#FFB020" stroke-width="3"/>
+    <text x="5" y="113" fill="#FFB020" font-size="17" letter-spacing="4">ACADEMY</text>
+  </g>
+</svg>
