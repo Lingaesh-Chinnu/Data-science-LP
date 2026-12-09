@@ -4003,3 +4003,38 @@ body {
     padding: 64px 0;
   }
 }
+
+/* Use the original Brand Monk mark on its intended white tile. */
+.wm-brand img {
+  width: 128px;
+  height: 78px;
+  padding: 5px 8px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.ft-slim .fs-logo {
+  width: 106px;
+  height: 65px;
+  padding: 4px 6px;
+  background: #FFFFFF;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .wm-brand img {
+    width: 88px;
+    height: 54px;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 370px) {
+  .wm-brand img {
+    width: 72px;
+    height: 44px;
+    padding: 3px 5px;
+  }
+}

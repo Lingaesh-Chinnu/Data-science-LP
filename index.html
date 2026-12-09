@@ -4058,6 +4058,41 @@ body {
   }
 }
 
+/* Use the original Brand Monk mark on its intended white tile. */
+.wm-brand img {
+  width: 128px;
+  height: 78px;
+  padding: 5px 8px;
+  background: #FFFFFF;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.ft-slim .fs-logo {
+  width: 106px;
+  height: 65px;
+  padding: 4px 6px;
+  background: #FFFFFF;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+@media (max-width: 600px) {
+  .wm-brand img {
+    width: 88px;
+    height: 54px;
+    padding: 4px 6px;
+  }
+}
+
+@media (max-width: 370px) {
+  .wm-brand img {
+    width: 72px;
+    height: 44px;
+    padding: 3px 5px;
+  }
+}
+
   </style>
 
   <!-- Structured Data Graph -->
@@ -4269,7 +4304,7 @@ window.BMA_CONFIG = {
   <header class="wm-nav" role="banner">
     <div class="wm-navcard">
       <a class="wm-brand" href="#top" aria-label="Brand Monk Academy — AI-Integrated Data Science Home">
-        <img src="assets/brand-monk-academy-contrast.svg" alt="Brand Monk Academy logo" width="144" height="58" decoding="async"
+        <img src="assets/brand-monk-academy.png" alt="Brand Monk Academy logo" width="128" height="78" decoding="async"
           fetchpriority="high" />
       </a>
       <nav aria-label="Primary navigation">
@@ -5767,8 +5802,8 @@ window.BMA_CONFIG = {
   <footer class="ft ft-slim" role="contentinfo">
     <div class="wm-wrap fs-grid">
       <div class="fs-brand">
-        <img alt="Brand Monk Academy logo" class="fs-logo" width="144" height="58" decoding="async" loading="lazy"
-          src="assets/brand-monk-academy-contrast.svg" />
+        <img alt="Brand Monk Academy logo" class="fs-logo" width="128" height="78" decoding="async" loading="lazy"
+          src="assets/brand-monk-academy.png" />
         <p>AI-Integrated Data Science Program — 3-Month Industry-Led, Project-Based Learning by Brand Monk Academy.</p>
       </div>
       <nav aria-label="Course links">
