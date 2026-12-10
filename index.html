@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#19234B" />
+  <meta name="theme-color" content="#2B1538" />
   <title>AI-Integrated Data Science Program (3 Months) | Brand Monk Academy</title>
   <meta name="description"
     content="Brand Monk Academy's 3-month industry-led, project-based AI-Integrated Data Science Program. Learn SQL, Excel, Power BI, Python, Statistics, Machine Learning, and AI-powered application integration across 4–5 project experiences. Online &amp; Offline." />
@@ -4583,6 +4583,10 @@ body {
   background-repeat: no-repeat;
 }
 
+.lg-copy h1 {
+  font-size: clamp(38px, 4vw, 56px);
+}
+
 @media (max-width: 980px) {
   .ds-hero::before {
     background-color: #1C2B68;
@@ -4596,13 +4600,18 @@ body {
   }
 }
 
+@media (max-width: 600px) {
+  .lg-copy h1 {
+    font-size: clamp(28px, 7vw, 38px);
+  }
+}
+
 .ds-comparison-scroll {
   margin-top: 30px;
   overflow-x: auto;
   overscroll-behavior-x: contain;
-  background: linear-gradient(145deg, #263B7A 0%, #20346F 100%);
+  background: transparent;
   border: 1px solid rgba(194, 206, 246, 0.3);
-  box-shadow: 0 16px 38px rgba(7, 14, 42, 0.22);
   scrollbar-color: #F59A43 #20346F;
   -webkit-overflow-scrolling: touch;
 }
@@ -4617,6 +4626,7 @@ body {
   min-width: 900px;
   table-layout: fixed;
   border-collapse: collapse;
+  background: transparent;
   color: #E8EDFF;
   font-size: 15px;
   line-height: 1.5;
@@ -4635,7 +4645,7 @@ body {
 }
 
 .ds-comparison-table thead th {
-  background: #304A95;
+  background: transparent;
   color: #FFFFFF;
   font-family: var(--font-display);
   font-size: 14px;
@@ -4654,7 +4664,20 @@ body {
 }
 
 .ds-comparison-table tbody tr:nth-child(even) {
-  background: rgba(255, 255, 255, 0.045);
+  background: transparent;
+}
+
+.ds-comparison-table thead th:last-child {
+  background: rgba(245, 154, 67, 0.28);
+  color: #FFD39A;
+  border-bottom-color: #F59A43;
+}
+
+.ds-comparison-table tbody td:last-child {
+  background: rgba(245, 154, 67, 0.14);
+  color: #FFF1DC;
+  border-left: 1px solid rgba(245, 154, 67, 0.35);
+  border-right: 1px solid rgba(245, 154, 67, 0.35);
 }
 
 .ds-comparison-table tbody tr:last-child th,
@@ -4663,6 +4686,10 @@ body {
 }
 
 @media (max-width: 600px) {
+  #why-ai-ds {
+    display: none;
+  }
+
   .ds-comparison-scroll {
     margin-top: 24px;
   }
@@ -4671,6 +4698,531 @@ body {
   .ds-comparison-table td {
     padding: 12px;
     font-size: 14px;
+  }
+}
+
+/* Brand palette: Royal Violet, Deep Plum, Pearl Grey, Wine Red, Warm White, Charcoal. */
+:root {
+  --navy: #2B1538;
+  --blue: #24212A;
+  --deep: #2B1538;
+  --accent: #6D28D9;
+  --orange: #6D28D9;
+  --pink: #812544;
+  --purple: #6D28D9;
+  --amber: #6D28D9;
+  --amber-strong: #812544;
+  --card: #24212A;
+  --line: rgba(231, 227, 234, 0.24);
+  --mist: #E7E3EA;
+  --white: #FAF7F2;
+  --ink: #FAF7F2;
+  --ink-soft: #E7E3EA;
+  --ink-mute: #E7E3EA;
+  --ink-faint: #E7E3EA;
+  --ink-ghost: #E7E3EA;
+  --cta: linear-gradient(105deg, #6D28D9, #812544);
+  --cta-hot: linear-gradient(90deg, #812544, #6D28D9);
+  --bg: linear-gradient(145deg, #2B1538, #24212A);
+  --border-card: rgba(109, 40, 217, 0.24);
+  --border-soft: rgba(109, 40, 217, 0.2);
+}
+
+html {
+  background: #2B1538;
+}
+
+body {
+  background: linear-gradient(145deg, #2B1538 0%, #24212A 100%) fixed;
+  color: #E7E3EA;
+}
+
+.wm-nav,
+.wm-navcard {
+  background: rgba(43, 21, 56, 0.96) !important;
+  border-color: rgba(231, 227, 234, 0.18) !important;
+}
+
+.wm-banner {
+  background: rgba(36, 33, 42, 0.92);
+  border-color: rgba(231, 227, 234, 0.2);
+  color: #FAF7F2;
+}
+
+.ds-hero {
+  background: #2B1538 !important;
+}
+
+.ds-hero::before {
+  background-color: #2B1538;
+  background-image:
+    linear-gradient(90deg, rgba(43, 21, 56, 0.88) 0%, rgba(43, 21, 56, 0.72) 54%, rgba(36, 33, 42, 0.96) 100%),
+    url("assets/ds/1ef34cec74-6aaa947a8312a9080638ecef_bg-fde-new.avif");
+  background-blend-mode: normal;
+}
+
+.wm-section-warm {
+  background: #FAF7F2;
+  color: #24212A;
+  border-color: rgba(43, 21, 56, 0.12);
+}
+
+.wm-section-pearl {
+  background: #E7E3EA;
+  color: #24212A;
+  border-color: rgba(43, 21, 56, 0.14);
+}
+
+.wm-section-charcoal {
+  background: #24212A;
+  color: #FAF7F2;
+  border-color: rgba(231, 227, 234, 0.12);
+}
+
+.wm-section-plum {
+  background: #2B1538;
+  color: #FAF7F2;
+  border-color: rgba(231, 227, 234, 0.12);
+}
+
+#mentors.wm-section {
+  background: #24212A !important;
+  color: #FAF7F2 !important;
+}
+
+.wm-section-warm *,
+.wm-section-pearl * {
+  color: #24212A !important;
+}
+
+.wm-section-charcoal *,
+.wm-section-plum *,
+.ds-hero *,
+.wm-closing *,
+.ft-slim * {
+  color: #E7E3EA !important;
+}
+
+#mentors * {
+  color: #E7E3EA !important;
+}
+
+#mentors .wm-grad-text,
+#mentors .wm-eyebrow {
+  color: #FAF7F2 !important;
+}
+
+.wm-grad-text,
+.wm-section-warm .wm-grad-text,
+.wm-section-pearl .wm-grad-text,
+.wm-eyebrow,
+.wm-eyebrow-wine,
+.wm-section-warm .wm-eyebrow,
+.wm-section-pearl .wm-eyebrow,
+.wm-section-charcoal .wm-eyebrow,
+.wm-section-plum .wm-eyebrow {
+  color: #6D28D9 !important;
+  background: none !important;
+  background-image: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.wm-section-warm .wm-eyebrow,
+.wm-section-pearl .wm-eyebrow {
+  background: rgba(109, 40, 217, 0.08) !important;
+  border-color: rgba(109, 40, 217, 0.5) !important;
+}
+
+.wm-section-charcoal .wm-eyebrow,
+.wm-section-plum .wm-eyebrow,
+.ds-hero .wm-eyebrow,
+.wm-closing .wm-eyebrow,
+.wm-section-charcoal .wm-eyebrow-wine,
+.wm-section-plum .wm-eyebrow-wine {
+  background: rgba(231, 227, 234, 0.08) !important;
+  border-color: rgba(231, 227, 234, 0.45) !important;
+  color: #FAF7F2 !important;
+}
+
+.wm-section-charcoal .wm-grad-text,
+.wm-section-plum .wm-grad-text,
+.ds-hero .wm-grad-text,
+.wm-closing .wm-grad-text {
+  color: #FAF7F2 !important;
+}
+
+.hero-title-light,
+.hero-title-accent {
+  color: #FAF7F2 !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+
+.wm-btn,
+.wm-nav-consult,
+.submit-btn,
+.sticky-cta .wm-btn {
+  background: #6D28D9 !important;
+  border-color: #6D28D9 !important;
+  color: #FAF7F2 !important;
+}
+
+.wm-btn:hover,
+.wm-nav-consult:hover,
+.submit-btn:hover,
+.sticky-cta .wm-btn:hover {
+  background: #812544 !important;
+  border-color: #812544 !important;
+  color: #FAF7F2 !important;
+}
+
+.wm-btn-ghost,
+.wm-btn.wm-btn-ghost {
+  background: transparent !important;
+  border-color: rgba(231, 227, 234, 0.55) !important;
+  color: #FAF7F2 !important;
+}
+
+.wm-section-warm .wm-btn-ghost,
+.wm-section-pearl .wm-btn-ghost {
+  border-color: #6D28D9 !important;
+  color: #6D28D9 !important;
+}
+
+.wm-section-warm .wm-btn-ghost:hover,
+.wm-section-pearl .wm-btn-ghost:hover {
+  color: #FAF7F2 !important;
+}
+
+.wm-callbtn {
+  background: #812544 !important;
+  border-color: #812544 !important;
+  color: #FAF7F2 !important;
+}
+
+.wm-callbtn:hover {
+  background: #6D28D9 !important;
+  border-color: #6D28D9 !important;
+  color: #FAF7F2 !important;
+}
+
+.lg-audience {
+  background: rgba(36, 33, 42, 0.76) !important;
+  border-color: rgba(231, 227, 234, 0.3) !important;
+}
+
+.lg-audience li,
+.lg-audience .lg-aud-label {
+  color: #FAF7F2 !important;
+}
+
+.lg-audience .lg-aud-label {
+  background: #812544 !important;
+}
+
+.lg-form,
+.lg-card,
+.ds-visual,
+.problem-card,
+.why-ds-card,
+.proj-list-card,
+.proj-hl-card,
+.exposure-card,
+.who-card,
+.sched-card,
+.outcome-card,
+.campus-card,
+.usp-card,
+.road-card,
+.eco-card,
+.curr-mod,
+.wm-faq details,
+.cohort-fact,
+.fee-shell,
+.fee-options,
+.expert,
+.diff-card {
+  background-color: rgba(231, 227, 234, 0.1) !important;
+  border-color: rgba(109, 40, 217, 0.28) !important;
+}
+
+.lg-form {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.wm-section-warm .wm-sec-head h2,
+.wm-section-warm .wm-sec-head h3,
+.wm-section-pearl .wm-sec-head h2,
+.wm-section-pearl .wm-sec-head h3,
+.wm-section-warm .lg-form h2,
+.wm-section-pearl .lg-form h2 {
+  color: #24212A !important;
+}
+
+.form_input,
+.form_select {
+  background: #FAF7F2 !important;
+  border-color: rgba(43, 21, 56, 0.28) !important;
+  color: #24212A !important;
+}
+
+.form_input::placeholder {
+  color: #2B1538 !important;
+  opacity: 0.72;
+}
+
+.form_label {
+  color: #E7E3EA !important;
+}
+
+option {
+  background: #FAF7F2;
+  color: #24212A;
+}
+
+.ds-pipe-card {
+  background: rgba(231, 227, 234, 0.1);
+  border-color: rgba(109, 40, 217, 0.28);
+}
+
+.lg-trust li {
+  background: rgba(109, 40, 217, 0.12);
+  border-color: rgba(109, 40, 217, 0.28);
+}
+
+.difference-panel {
+  background: #2B1538 !important;
+  border-color: rgba(109, 40, 217, 0.4) !important;
+}
+
+#problem .difference-panel * {
+  color: #E7E3EA !important;
+}
+
+#problem .difference-panel .wm-eyebrow,
+#problem .difference-panel .wm-grad-text,
+#problem .difference-panel .diff-tag {
+  color: #FAF7F2 !important;
+}
+
+#problem .difference-panel .wm-eyebrow {
+  background: rgba(109, 40, 217, 0.2) !important;
+  border-color: rgba(231, 227, 234, 0.32) !important;
+}
+
+#problem .difference-panel .diff-tag {
+  background: rgba(129, 37, 68, 0.5) !important;
+}
+
+.diff-bma::before,
+.diff-trad .diff-list li::before,
+.diff-bma .diff-list li::before {
+  background: #6D28D9 !important;
+}
+
+.curr-mod summary {
+  background: rgba(109, 40, 217, 0.1) !important;
+  color: #24212A !important;
+}
+
+.curr-note,
+.curr-distinction,
+.curr-support-bar {
+  background: rgba(109, 40, 217, 0.1) !important;
+  border-color: rgba(109, 40, 217, 0.28) !important;
+  color: #24212A !important;
+}
+
+.curr-distinction h3 {
+  color: #2B1538 !important;
+}
+
+.wm-section-warm .problem-num,
+.wm-section-warm .exposure-tag,
+.wm-section-pearl .problem-num,
+.wm-section-pearl .exposure-tag,
+.wm-section-warm .sched-label,
+.wm-section-pearl .sched-label {
+  background: rgba(109, 40, 217, 0.12) !important;
+  border-color: rgba(109, 40, 217, 0.3) !important;
+  color: #2B1538 !important;
+}
+
+#mentors .wm-eyebrow {
+  background: linear-gradient(90deg, rgba(109, 40, 217, 0.32), rgba(129, 37, 68, 0.3)) !important;
+  border-color: rgba(109, 40, 217, 0.6) !important;
+  color: #FAF7F2 !important;
+}
+
+.sticky-cta {
+  background: #2B1538 !important;
+  border-color: rgba(231, 227, 234, 0.2) !important;
+}
+
+.bma-dialog {
+  background: #24212A !important;
+  border-color: rgba(109, 40, 217, 0.4) !important;
+  color: #E7E3EA !important;
+}
+
+.wm-form-bar {
+  background: #812544 !important;
+  color: #FAF7F2 !important;
+}
+
+.ds-comparison-scroll {
+  border-color: rgba(109, 40, 217, 0.28);
+  scrollbar-color: #6D28D9 #E7E3EA;
+}
+
+.ds-comparison-scroll:focus-visible {
+  outline-color: #6D28D9;
+}
+
+.ds-comparison-table {
+  color: #24212A;
+}
+
+.ds-comparison-table th,
+.ds-comparison-table td {
+  border-bottom-color: rgba(43, 21, 56, 0.18);
+}
+
+.ds-comparison-table thead th {
+  color: #2B1538;
+  border-bottom-color: #6D28D9;
+}
+
+.ds-comparison-table tbody th[scope="row"] {
+  color: #812544;
+}
+
+.ds-comparison-table tbody td {
+  color: #24212A;
+  border-left-color: rgba(43, 21, 56, 0.16);
+}
+
+.ds-comparison-table thead th:last-child {
+  background: rgba(109, 40, 217, 0.16);
+  color: #2B1538;
+  border-bottom-color: #812544;
+}
+
+.ds-comparison-table tbody td:last-child {
+  background: rgba(109, 40, 217, 0.1);
+  color: #24212A;
+  border-left-color: rgba(109, 40, 217, 0.42);
+  border-right-color: rgba(109, 40, 217, 0.42);
+}
+
+.ft.ft-slim {
+  background: #24212A;
+}
+
+.ft.ft-slim,
+.ft.ft-slim * {
+  color: #E7E3EA !important;
+}
+
+.wm-brand img,
+.ft-slim .fs-logo {
+  background: #FAF7F2 !important;
+}
+
+.wm-closing {
+  background: linear-gradient(135deg, #2B1538, #24212A);
+  color: #FAF7F2;
+}
+
+#hero-title .hero-title-light,
+#hero-title .hero-title-accent {
+  color: #FAF7F2 !important;
+  -webkit-text-fill-color: #FAF7F2 !important;
+  background: none !important;
+}
+
+#hero-title .hero-title-light,
+#hero-title .hero-title-accent {
+  width: auto;
+  max-width: none;
+  padding: 0;
+  border-radius: 0;
+}
+
+.ds-comparison-table th,
+.ds-comparison-table td {
+  border-bottom: 0 !important;
+}
+
+.ds-comparison-scroll {
+  border: 0;
+}
+
+.ds-comparison-table thead th:last-child {
+  background: rgba(109, 40, 217, 0.27);
+  border-top: 3px solid #6D28D9;
+  border-left: 2px solid rgba(109, 40, 217, 0.5);
+  border-right: 2px solid rgba(109, 40, 217, 0.5);
+}
+
+.ds-comparison-table tbody td:last-child {
+  background: rgba(109, 40, 217, 0.17);
+  border-left: 2px solid rgba(109, 40, 217, 0.5);
+  border-right: 2px solid rgba(109, 40, 217, 0.5);
+  font-weight: 500;
+}
+
+#curriculum .curr-mod {
+  background: #2B1538 !important;
+  border-color: rgba(109, 40, 217, 0.5) !important;
+}
+
+#curriculum .curr-mod *,
+#curriculum .curr-mod summary {
+  color: #FAF7F2 !important;
+}
+
+#curriculum .curr-mod summary {
+  background: rgba(109, 40, 217, 0.22) !important;
+}
+
+#curriculum .curr-mod .curr-body {
+  border-top-color: rgba(231, 227, 234, 0.24);
+}
+
+#curriculum .curr-mod .curr-note {
+  background: rgba(231, 227, 234, 0.08) !important;
+  border-color: rgba(231, 227, 234, 0.24) !important;
+  color: #FAF7F2 !important;
+}
+
+#curriculum .curr-mod .curr-sum-plus::after {
+  color: #FAF7F2 !important;
+}
+
+#curriculum .curr-support-bar {
+  justify-content: center;
+  padding: 0;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+@media (min-width: 981px) {
+  #ecosystem .eco-grid > .eco-card:nth-last-child(3) {
+    grid-column-start: 2;
+  }
+}
+
+#projects .proj-steps li::before {
+  color: #FAF7F2 !important;
+}
+
+@media (max-width: 980px) {
+  .ds-hero::before {
+    background-image:
+      linear-gradient(180deg, rgba(43, 21, 56, 0.28), rgba(36, 33, 42, 0.48)),
+      url("assets/ds/1ef34cec74-6aaa947a8312a9080638ecef_bg-fde-new.avif");
   }
 }
   </style>
