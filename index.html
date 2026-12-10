@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0B1120" />
+  <meta name="theme-color" content="#19234B" />
   <title>AI-Integrated Data Science Program (3 Months) | Brand Monk Academy</title>
   <meta name="description"
     content="Brand Monk Academy's 3-month industry-led, project-based AI-Integrated Data Science Program. Learn SQL, Excel, Power BI, Python, Statistics, Machine Learning, and AI-powered application integration across 4–5 project experiences. Online &amp; Offline." />
@@ -50,7 +50,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" />
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" />
   <style>
 /* Brand Monk Academy — AI-Integrated Data Science Landing Page
    Executive UI system: deep navy-slate surfaces, warm amber accents,
@@ -2442,7 +2442,7 @@ summary:focus-visible {
 }
 
 .ft-slim .fs-privacy[open] summary::after {
-  content: " 2";
+  content: " \2212";
 }
 
 .ft-slim .fs-privacy p {
@@ -4093,6 +4093,508 @@ body {
   }
 }
 
+/* FDE reference visual system: navy canvas, electric blue depth, orange/pink accents. */
+:root {
+  --navy: #19234B;
+  --blue: #293F83;
+  --deep: #354D91;
+  --accent: #536BD0;
+  --sky: #7F8EB8;
+  --mist: #C2CEF6;
+  --orange: #F59A43;
+  --pink: #EC3B87;
+  --purple: #B23FE0;
+  --card: #111216;
+  --line: #53618A;
+  --grey: #A9A9AC;
+  --input: #1E2435;
+  --ink: #FFFFFF;
+  --ink-soft: #DFE5F7;
+  --ink-mute: #C9D1EC;
+  --ink-faint: #A9A9AC;
+  --ink-ghost: #A9A9AC;
+  --cta: linear-gradient(105deg, #536BD0, #F59A43);
+  --cta-hot: linear-gradient(90deg, #B23FE0, #EC3B87);
+  --bg: linear-gradient(145deg, #19234B, #293F83 68%, #354D91);
+  --border-card: #53618A;
+  --border-soft: rgba(83, 97, 138, 0.55);
+  --card-hover: #F59A43;
+  --font-sans: 'Inter', 'Inter Variable', system-ui, -apple-system, Arial, sans-serif;
+  --font-display: 'Space Grotesk', 'Space grotesk Variable', system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  background: #19234B;
+}
+
+body {
+  background: linear-gradient(145deg, #19234B, #293F83 68%, #354D91) fixed;
+  color: #DFE5F7;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4,
+.heading-style-h5,
+.curr-sum-title {
+  font-family: var(--font-display);
+}
+
+.wm-section-warm,
+.wm-section-pearl,
+.wm-section-charcoal,
+.wm-section-plum {
+  color: #FFFFFF;
+  border-color: rgba(194, 206, 246, 0.12);
+}
+
+.wm-section-warm {
+  background:
+    radial-gradient(700px 420px at 50% 0%, rgba(236, 59, 135, 0.14), transparent 70%),
+    radial-gradient(700px 380px at 85% 100%, rgba(245, 154, 67, 0.11), transparent 65%),
+    #0F1530;
+}
+
+.wm-section-pearl {
+  background: #0F1530;
+}
+
+.wm-section-charcoal {
+  background: #0B0D13;
+}
+
+.wm-section-plum {
+  background: linear-gradient(180deg, #141C3F 0%, #0F1530 100%);
+}
+
+.ds-hero,
+.ds-hero::before {
+  background:
+    radial-gradient(ellipse at 78% 16%, rgba(83, 107, 208, 0.3), transparent 42%),
+    radial-gradient(ellipse at 16% 88%, rgba(245, 154, 67, 0.12), transparent 38%),
+    linear-gradient(135deg, #111A3B 0%, #19234B 54%, #253873 100%);
+}
+
+.ds-tech-bg {
+  opacity: 0.55;
+}
+
+.ds-bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(194, 206, 246, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(194, 206, 246, 0.05) 1px, transparent 1px);
+}
+
+.wm-grad-text {
+  color: #F59A43;
+  background: linear-gradient(90deg, #F59A43 0%, #EC3B87 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-title-light {
+  color: #FFFFFF !important;
+  background: none !important;
+  -webkit-text-fill-color: #FFFFFF !important;
+}
+
+.hero-title-accent {
+  color: #F59A43 !important;
+  background: linear-gradient(90deg, #F59A43, #EC3B87) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.wm-eyebrow,
+.wm-eyebrow-wine {
+  color: #F59A43;
+  background: rgba(245, 154, 67, 0.08);
+  border-color: rgba(245, 154, 67, 0.48);
+}
+
+.wm-btn,
+.wm-nav-consult,
+.submit-btn,
+.sticky-cta .wm-btn {
+  background: linear-gradient(105deg, #536BD0, #F59A43);
+  color: #FFFFFF;
+  border-color: transparent;
+  border-radius: 0;
+  clip-path: polygon(12px 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 12px);
+}
+
+.wm-btn:hover,
+.wm-nav-consult:hover,
+.submit-btn:hover,
+.sticky-cta .wm-btn:hover {
+  background: linear-gradient(105deg, #657CE0, #FFB26B);
+  color: #FFFFFF;
+}
+
+.wm-btn-ghost,
+.wm-btn.wm-btn-ghost {
+  background: rgba(17, 18, 22, 0.4);
+  color: #FFFFFF;
+  border: 1px solid rgba(194, 206, 246, 0.38);
+  border-radius: 0;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+}
+
+.wm-btn-ghost:hover,
+.wm-btn.wm-btn-ghost:hover {
+  border-color: #F59A43;
+  background: rgba(245, 154, 67, 0.1);
+}
+
+.wm-nav {
+  background: rgba(25, 35, 75, 0.9);
+  backdrop-filter: blur(14px);
+}
+
+.wm-navcard {
+  background: rgba(17, 18, 22, 0.88);
+  border-color: rgba(194, 206, 246, 0.22);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.wm-callbtn {
+  background: #F59A43;
+  color: #19234B;
+  border-color: transparent;
+  border-radius: 0;
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  animation: none;
+}
+
+.wm-banner {
+  background: rgba(17, 18, 22, 0.84);
+  border-color: rgba(194, 206, 246, 0.16);
+  color: #C2CEF6;
+}
+
+.lg-audience {
+  background: rgba(17, 18, 22, 0.55);
+  border: 1px solid rgba(245, 154, 67, 0.5);
+  border-radius: 0;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+.lg-audience li {
+  color: #F59A43;
+}
+
+.lg-audience .lg-aud-label {
+  color: #19234B;
+  background: #F59A43;
+}
+
+.lg-card,
+.ds-visual,
+.problem-card,
+.why-ds-card,
+.proj-list-card,
+.proj-hl-card,
+.exposure-card,
+.who-card,
+.sched-card,
+.outcome-card,
+.campus-card,
+.usp-card,
+.road-card,
+.eco-card,
+.curr-mod,
+.wm-faq details,
+.cohort-fact,
+.expert,
+.diff-card,
+.fee-shell,
+.fee-options {
+  background: #111216;
+  border: 1px solid #53618A;
+  border-radius: 0;
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.28);
+}
+
+.lg-card {
+  background: #111216;
+  border-color: rgba(194, 206, 246, 0.28);
+}
+
+.form_input,
+.form_select {
+  background: #1E2435;
+  color: #FFFFFF;
+  border-color: #53618A;
+}
+
+.form_label {
+  color: #C2CEF6;
+}
+
+.wm-sec-head h2,
+.wm-sec-head h3,
+.lg-form h2,
+.expert h3 {
+  color: #FFFFFF;
+}
+
+.wm-sec-head p,
+.wm-faq details div p,
+.curr-body p,
+.lg-form-sub {
+  color: #C9D1EC;
+}
+
+.difference-panel,
+.difference-panel .diff-card {
+  background: #111216;
+  border-color: #53618A;
+  border-radius: 0;
+  color: #DFE5F7;
+}
+
+#mentors.wm-section,
+#fee.wm-section {
+  background: #0B0D13;
+  color: #FFFFFF;
+  border-color: rgba(83, 97, 138, 0.55);
+}
+
+#mentors .wm-sec-head h2,
+#fee .wm-sec-head h2,
+#mentors .wm-sec-head p,
+#fee .wm-sec-head p,
+#mentors .expert h3,
+#fee .fee-options h3 {
+  color: #FFFFFF;
+}
+
+#mentors .wm-eyebrow,
+#fee .wm-eyebrow,
+#mentors .wm-grad-text,
+#fee .wm-grad-text {
+  color: #F59A43 !important;
+}
+
+#mentors .expert {
+  background: #111216;
+  border-color: #53618A;
+  border-radius: 0;
+}
+
+#mentors .expert img {
+  mix-blend-mode: normal;
+}
+
+#mentors .expert .role,
+#fee .fee-amount,
+#fee .fee-kicker {
+  color: #F59A43;
+}
+
+#fee .fee-price-box,
+#fee .fee-options {
+  background: #111216;
+  border-color: #53618A;
+  border-radius: 0;
+  color: #DFE5F7;
+}
+
+#fee .fee-sub,
+#fee .fee-list,
+#fee .fee-disclaimer {
+  color: #C9D1EC;
+}
+
+#fee .fee-shell {
+  grid-template-columns: minmax(0, 760px);
+  justify-content: center;
+}
+
+#fee .fee-options {
+  width: 100%;
+}
+
+#fee .fee-options h3 {
+  text-align: center;
+}
+
+.ft.ft-slim {
+  background: #0B0D13;
+  border-color: #53618A;
+}
+
+.ft-slim .fs-logo {
+  width: 106px;
+  height: 65px;
+  padding: 4px 6px;
+  background: #FFFFFF;
+  border-radius: 8px;
+  object-fit: contain;
+}
+
+.bma-dialog {
+  background: #111216;
+  border-color: #53618A;
+  border-radius: 0;
+  clip-path: polygon(16px 0, 100% 0, 100% calc(100% - 16px), calc(100% - 16px) 100%, 0 100%, 0 16px);
+}
+
+@media (max-width: 600px) {
+  .wm-brand img {
+    width: 88px;
+    height: 54px;
+    padding: 4px 6px;
+    background: #FFFFFF;
+    border-radius: 8px;
+  }
+
+  .wm-callbtn {
+    background: #F59A43;
+    color: #19234B;
+  }
+}
+
+@media (max-width: 370px) {
+  .wm-brand img {
+    width: 72px;
+    height: 44px;
+    padding: 3px 5px;
+  }
+}
+
+/* FDE screenshot final overrides */
+.wm-nav { padding: 0 !important; background: #0B0D13 !important; backdrop-filter: none !important; }
+.wm-navcard { position: relative; width: 100% !important; height: 60px; min-height: 60px; margin: 0 !important; padding: 6px 15px !important; background: #0B0D13 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.wm-brand img { width: 86px !important; height: 44px !important; padding: 3px 5px !important; background: #FFFFFF !important; border-radius: 6px !important; object-fit: contain; }
+.wm-navact { gap: 10px; }
+.wm-nav-consult, .wm-callbtn { min-height: 40px !important; height: 40px !important; padding: 0 15px !important; background: #F59A43 !important; color: #19234B !important; border: 0 !important; border-radius: 4px !important; clip-path: none !important; box-shadow: none !important; }
+.wm-banner { position: absolute; top: 50%; left: 50%; z-index: 3; width: max-content; max-width: calc(100% - 450px); min-height: 0; margin: 0; padding: 6px 12px; transform: translate(-50%, -50%); background: #293F83; border: 0; border-radius: 0; box-shadow: none; color: #FFFFFF; font-size: 12px; line-height: 1.35; }
+.wm-banner svg { display: none; }
+.ds-hero { position: relative; isolation: isolate; padding-top: 0 !important; background: #19234B !important; }
+.ds-hero::before { z-index: 0; background: linear-gradient(90deg, rgba(25,35,75,.42) 0%, rgba(25,35,75,.28) 56%, rgba(11,13,19,.96) 60%, #0B0D13 100%), url("assets/ds/1ef34cec74-6aaa947a8312a9080638ecef_bg-fde-new.avif"); background-size: 100% 100%, cover; background-position: center, 52% center; background-repeat: no-repeat; }
+.ds-hero > .wm-wrap { position: relative; z-index: 2; }
+.ds-tech-bg, .ds-bg-grid, .ds-bg-svg { display: none !important; }
+.lg-form { padding-top: 0 !important; }
+.lg-fields, .lg-dyn { grid-template-columns: 1fr !important; }
+.lg-fields > .form_field-wrapper, .lg-dyn > .form_field-wrapper { grid-column: 1 / -1 !important; }
+.form_input, .form_select { height: 40px !important; padding: 0 12px !important; background: #F1F1F2 !important; color: #1D2233 !important; border: 1px solid #E3E5EA !important; border-radius: 0 !important; font-size: 14px !important; }
+.form_input::placeholder { color: #8A8FA3 !important; }
+.form_select option { background: #F1F1F2; color: #1D2233; }
+.form_input:focus, .form_select:focus { box-shadow: 0 0 0 2px #F59A43 !important; }
+.wm-form-bar { background: #293F83 !important; color: #FFFFFF !important; }
+.submit-btn { background: #F59A43 !important; color: #19234B !important; border-color: #F59A43 !important; clip-path: polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px) !important; }
+.submit-btn:hover { background: #FFB26B !important; color: #19234B !important; }
+.sticky-cta .wm-btn { background: #FFFFFF !important; color: #19234B !important; clip-path: polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px) !important; }
+.lg-audience { background: rgba(17,18,22,.55) !important; border: 1px solid rgba(245,154,67,.5) !important; border-radius: 0 !important; clip-path: polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px) !important; }
+.lg-audience li { color: #F59A43 !important; }
+.lg-audience .lg-aud-label { color: #19234B !important; background: #F59A43 !important; }
+@media (max-width: 900px) {
+  .wm-nav { display: flex; flex-direction: column; }
+  .wm-navcard { flex: 0 0 60px; }
+  .wm-banner { position: static; width: 100%; max-width: none; min-height: 30px; padding: 5px 12px; transform: none; text-align: center; }
+}
+@media (max-width: 600px) { .wm-brand img { width: 80px !important; height: 42px !important; } }
+@media (max-width: 370px) { .wm-brand img { width: 70px !important; height: 38px !important; } }
+
+/* Contrast audit: restore readable FDE colors over dark surfaces. */
+.difference-panel .wm-sec-head h3,
+.difference-panel .diff-head h4 {
+  color: #FFFFFF !important;
+}
+
+.difference-panel .wm-sec-head p,
+.difference-panel .diff-list li,
+.difference-panel .diff-bma .diff-list li {
+  color: #C9D1EC !important;
+}
+
+.difference-panel .wm-eyebrow {
+  color: #F59A43 !important;
+  border-color: rgba(245, 154, 67, 0.55) !important;
+  background: rgba(245, 154, 67, 0.08) !important;
+}
+
+.difference-panel .wm-grad-text {
+  color: #F59A43 !important;
+  background: linear-gradient(90deg, #F59A43 0%, #EC3B87 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+#mentors .wm-eyebrow,
+#fee .wm-eyebrow {
+  color: #B45309 !important;
+  background: #FFFBEB !important;
+  border-color: rgba(245, 154, 67, 0.55) !important;
+}
+
+#fee .emi-tenures-label {
+  color: #C9D1EC !important;
+}
+
+/* Lift the page blues to the reference tone instead of near-black navy. */
+:root {
+  --reference-blue: #1C2B68;
+  --bg: linear-gradient(145deg, #1C2B68 0%, #293F83 68%, #354D91 100%);
+}
+
+html {
+  background: #1C2B68;
+}
+
+body {
+  background: linear-gradient(145deg, #1C2B68 0%, #293F83 68%, #354D91 100%) fixed;
+}
+
+.wm-section-warm {
+  background:
+    radial-gradient(700px 420px at 50% 0%, rgba(236, 59, 135, 0.13), transparent 70%),
+    radial-gradient(700px 380px at 85% 100%, rgba(245, 154, 67, 0.1), transparent 65%),
+    #1A285F;
+}
+
+.wm-section-pearl,
+.wm-section-plum {
+  background: linear-gradient(180deg, #1C2B68 0%, #17265A 100%);
+}
+
+.wm-section-charcoal,
+#mentors.wm-section,
+#fee.wm-section {
+  background: #14214F;
+}
+
+.ds-hero {
+  background: #1C2B68 !important;
+}
+
+.ds-hero::before {
+  background-color: #1C2B68;
+  background-image: url("assets/ds/1ef34cec74-6aaa947a8312a9080638ecef_bg-fde-new.avif");
+  background-blend-mode: screen;
+  background-size: cover;
+  background-position: 52% center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 980px) {
+  .ds-hero::before {
+    background-color: #1C2B68;
+    background-image:
+      linear-gradient(180deg, rgba(28, 43, 104, 0.16), rgba(28, 43, 104, 0.22)),
+      url("assets/ds/1ef34cec74-6aaa947a8312a9080638ecef_bg-fde-new.avif");
+    background-blend-mode: normal, screen;
+    background-size: 100% 100%, cover;
+    background-position: center, center;
+    background-repeat: no-repeat;
+  }
+}
   </style>
 
   <!-- Structured Data Graph -->
@@ -4348,9 +4850,9 @@ window.BMA_CONFIG = {
         <svg class="ds-bg-svg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice">
           <defs>
             <linearGradient id="dsPipeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.62" />
-              <stop offset="50%" stop-color="#FDE68A" stop-opacity="0.38" />
-              <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.62" />
+              <stop offset="0%" stop-color="#536BD0" stop-opacity="0.7" />
+              <stop offset="50%" stop-color="#C2CEF6" stop-opacity="0.5" />
+              <stop offset="100%" stop-color="#F59A43" stop-opacity="0.75" />
             </linearGradient>
           </defs>
           <!-- Flowing Pipeline Arcs -->
@@ -4372,10 +4874,10 @@ window.BMA_CONFIG = {
           <!-- Glowing Pipeline Nodes -->
           <circle class="ds-pulse-node" cx="260" cy="138" r="5" fill="#c2cef6" />
           <circle class="ds-pulse-node" cx="680" cy="120" r="4.5" fill="#c2cef6" />
-          <circle class="ds-pulse-node" cx="780" cy="180" r="5.5" fill="#F59E0B" />
-          <circle class="ds-pulse-node" cx="880" cy="225" r="5" fill="#F59E0B" />
+          <circle class="ds-pulse-node" cx="780" cy="180" r="5.5" fill="#F59A43" />
+          <circle class="ds-pulse-node" cx="880" cy="225" r="5" fill="#EC3B87" />
           <circle class="ds-pulse-node" cx="1180" cy="240" r="5" fill="#c2cef6" />
-          <circle class="ds-pulse-node" cx="480" cy="495" r="4.5" fill="#F59E0B" />
+          <circle class="ds-pulse-node" cx="480" cy="495" r="4.5" fill="#EC3B87" />
           <!-- Animated Data Packet Particles -->
           <circle r="3.5" fill="#ffffff">
             <animateMotion dur="11s" repeatCount="indefinite">
@@ -5502,15 +6004,6 @@ window.BMA_CONFIG = {
         </div>
 
         <div class="fee-shell">
-          <div class="fee-price-box">
-            <span class="fee-kicker">3-Month Program Fee</span>
-            <div class="fee-amount">₹40,000</div>
-            <p class="fee-sub">Complete 9-Module AI-Integrated Data Science Program · Max 25 Students</p>
-            <div class="sec-cta" style="margin-top:22px">
-              <a class="wm-btn" href="#register-form">Book Your Free 1:1 Consultation</a>
-            </div>
-          </div>
-
           <div class="fee-options">
             <h3>Payment &amp; EMI Options</h3>
             <ul class="fee-list">
