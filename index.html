@@ -4595,6 +4595,84 @@ body {
     background-repeat: no-repeat;
   }
 }
+
+.ds-comparison-scroll {
+  margin-top: 30px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  background: linear-gradient(145deg, #263B7A 0%, #20346F 100%);
+  border: 1px solid rgba(194, 206, 246, 0.3);
+  box-shadow: 0 16px 38px rgba(7, 14, 42, 0.22);
+  scrollbar-color: #F59A43 #20346F;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ds-comparison-scroll:focus-visible {
+  outline: 3px solid #F59A43;
+  outline-offset: 4px;
+}
+
+.ds-comparison-table {
+  width: 100%;
+  min-width: 900px;
+  table-layout: fixed;
+  border-collapse: collapse;
+  color: #E8EDFF;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.ds-comparison-table .ds-comparison-dimension {
+  width: 16%;
+}
+
+.ds-comparison-table th,
+.ds-comparison-table td {
+  padding: 15px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(194, 206, 246, 0.2);
+}
+
+.ds-comparison-table thead th {
+  background: #304A95;
+  color: #FFFFFF;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  border-bottom: 2px solid #F59A43;
+}
+
+.ds-comparison-table tbody th[scope="row"] {
+  color: #F59A43;
+  font-weight: 700;
+}
+
+.ds-comparison-table tbody td {
+  color: #E8EDFF;
+  border-left: 1px solid rgba(194, 206, 246, 0.16);
+}
+
+.ds-comparison-table tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.ds-comparison-table tbody tr:last-child th,
+.ds-comparison-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width: 600px) {
+  .ds-comparison-scroll {
+    margin-top: 24px;
+  }
+
+  .ds-comparison-table th,
+  .ds-comparison-table td {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
   </style>
 
   <!-- Structured Data Graph -->
@@ -5277,22 +5355,49 @@ window.BMA_CONFIG = {
             into functional applications.</p>
         </div>
 
-        <div class="why-ds-grid">
-          <article class="why-ds-card">
-            <h3>Not Just Reporting or Dashboards</h3>
-            <p>While SQL, Excel, and Power BI build strong analytical foundations, the program progresses through
-              Python, Mathematics, Statistics, and Machine Learning model development.</p>
-          </article>
-          <article class="why-ds-card">
-            <h3>AI-Assisted Learning, Not AI Replacement</h3>
-            <p>Students use modern AI tools to assist research, coding, debugging, and documentation—while remaining
-              accountable for statistical reasoning, testing, and output validation.</p>
-          </article>
-          <article class="why-ds-card">
-            <h3>From Models to Working Applications</h3>
-            <p>Instead of stopping at static notebooks, you learn how to integrate existing/pre-built AI and ML models
-              into functional applications using Flask / FastAPI and APIs.</p>
-          </article>
+        <div class="ds-comparison-scroll" role="region" aria-label="Data science role comparison" tabindex="0">
+          <table class="ds-comparison-table" aria-labelledby="why-ds-title">
+            <colgroup>
+              <col class="ds-comparison-dimension" />
+              <col />
+              <col />
+              <col />
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col">Dimension</th>
+                <th scope="col">Traditional Data Analyst</th>
+                <th scope="col">Traditional Data Scientist</th>
+                <th scope="col">AI-Integrated Data Scientist</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Primary Mission</th>
+                <td>Analyze historical data and create reports to support business decisions</td>
+                <td>Build predictive models and uncover patterns using statistical and ML techniques</td>
+                <td>Solve real-world business problems using Data Science, AI &amp; intelligent automation</td>
+              </tr>
+              <tr>
+                <th scope="row">Client Exposure</th>
+                <td>Moderate — understands business requirements and prepares reports</td>
+                <td>Moderate — translates business problems into analytical and predictive solutions</td>
+                <td>High — leads discovery, understands business needs, presents AI-powered solutions &amp; delivers business outcomes</td>
+              </tr>
+              <tr>
+                <th scope="row">Core Tech Stack</th>
+                <td>Excel, SQL, Power BI, Tableau, Data Visualization</td>
+                <td>Python, SQL, Statistics, Machine Learning, Data Modeling</td>
+                <td>Python, SQL, Excel, Power BI, Tableau, Machine Learning, Generative AI, AI Agents &amp; Automation</td>
+              </tr>
+              <tr>
+                <th scope="row">Success Metric</th>
+                <td>Reporting accuracy, dashboard performance &amp; actionable insights</td>
+                <td>Model accuracy, prediction performance &amp; statistical reliability</td>
+                <td>Business impact, predictive accuracy, intelligent automation &amp; measurable ROI</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
