@@ -5675,6 +5675,36 @@ window.BMA_CONFIG = {
                       </select>
                     </div>
 
+                    <div class="form_field-wrapper span-2">
+                      <label class="form_label" for="city">City</label>
+                      <input autocomplete="address-level2" class="form_input" data-name="City" id="city"
+                        maxlength="100" name="City" placeholder="Enter your city" required type="text" />
+                    </div>
+
+                    <div class="form_field-wrapper span-2">
+                      <label class="form_label" for="learning-commitment">Are you willing to commit time to learning and
+                        practice during the program?</label>
+                      <select class="form_input form_select" data-name="Learning Commitment" id="learning-commitment"
+                        name="Learning-Commitment" required>
+                        <option value="">Select your answer</option>
+                        <option value="fully-committed">Yes, I'm fully committed.</option>
+                        <option value="time-concerns">Yes, but I have time concerns.</option>
+                        <option value="not-sure">Not sure.</option>
+                      </select>
+                    </div>
+
+                    <div class="form_field-wrapper span-2">
+                      <label class="form_label" for="financial-preparedness">Are you financially prepared to invest in this
+                        program?</label>
+                      <select class="form_input form_select" data-name="Financial Preparedness"
+                        id="financial-preparedness" name="Financial-Preparedness" required>
+                        <option value="">Select your answer</option>
+                        <option value="ready-to-invest">Yes, I'm ready to invest.</option>
+                        <option value="needs-investment-plan">I'm willing to invest but need an investment plan</option>
+                        <option value="not-sure">Not sure.</option>
+                      </select>
+                    </div>
+
                     <div class="lg-dyn" data-show="professional" hidden>
                       <div class="form_field-wrapper">
                         <label class="form_label" for="experience">Work experience</label>
@@ -7212,6 +7242,9 @@ window.BMA_CONFIG = {
             email: emailVal,
             background: bgVal,
             backgroundLabel: bgLabel,
+            city: fieldVal('city'),
+            learningCommitment: fieldVal('learning-commitment'),
+            financialPreparedness: fieldVal('financial-preparedness'),
             experience: fieldVal('experience'),
             salaryRange: '',
             dataExposure: fieldVal('data-exposure'),
@@ -7229,6 +7262,8 @@ window.BMA_CONFIG = {
             sessionStorage.setItem('bma_last_lead', JSON.stringify({
               leadId: leadId, name: nameVal, phone: phoneVal, email: emailVal,
               background: bgVal, backgroundLabel: bgLabel, detail: detail,
+              city: lead.city, learningCommitment: lead.learningCommitment,
+              financialPreparedness: lead.financialPreparedness,
               batch: lead.batchPreference, mode: lead.attendMode
             }));
           } catch (err) { }
