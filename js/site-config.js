@@ -19,7 +19,7 @@ window.BMA_CONFIG = {
   ga4Id: '',
 
   // Meta (Facebook/Instagram) Pixel ID, e.g. '123456789012345'.
-  metaPixelId: '1214721039624771',
+  metaPixelId: '',
 
   // WhatsApp number for the thank-you page (country code, digits only).
   whatsappNumber: '919342837194'
