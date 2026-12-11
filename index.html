@@ -2747,7 +2747,6 @@ summary:focus-visible {
   }
   .problem-grid,
   .aud-grid,
-  .diff-grid,
   .why-ds-grid,
   .usp-grid-10,
   .eco-grid,
@@ -2763,6 +2762,9 @@ summary:focus-visible {
   .campus-row,
   .curr-topics {
     grid-template-columns: 1fr;
+  }
+  .diff-grid {
+    gap: 12px;
   }
   .fee-shell {
     padding: 24px 18px;
@@ -5484,7 +5486,7 @@ window.BMA_CONFIG = {
         <circle cx="12" cy="12" r="9" />
         <path d="M12 7v5l3 2" />
       </svg>
-      <span id="wm-rot">3-Month AI-Integrated Data Science Program • Maximum Cohort Size: 25 Students</span>
+      <span id="wm-rot">3-Month AI-Integrated Data Science Program • Maximum Cohort Size: 20 Students</span>
     </div>
   </header>
 
@@ -5572,7 +5574,7 @@ window.BMA_CONFIG = {
             </ul>
             <h1 id="hero-title">
               <span class="hero-title-line hero-title-light">Become an AI Data Scientist in just 3 Months</span>
-              <span class="hero-title-line hero-title-accent">Learn, Build & Earn.</span>
+              <span class="hero-title-line hero-title-accent">With Stipend</span>
             </h1>
             <p class="wm-lead">
               Learn by solving real-world problems, developing your own models, and integrating AI into functional
@@ -5630,16 +5632,16 @@ window.BMA_CONFIG = {
               <div class="ds-hero-metrics">
                 <div><b>3 Months</b><span>12-Week Program</span></div>
                 <div><b>4–5 Projects</b><span>Team + Individual</span></div>
-                <div><b>25 Students</b><span>Max Cohort Cap</span></div>
+                <div><b>20 Students</b><span>Max Cohort Cap</span></div>
               </div>
             </div>
           </div>
 
           <!-- LEAD CAPTURE FORM + TRUST + ACCREDITATIONS (Right Column) -->
           <div class="lg-form" id="register-form">
-            <!-- <p class="lg-first">3-Month Industry-Led, Project-Based Program · Max 25 Students</p> -->
+            <!-- <p class="lg-first">3-Month Industry-Led, Project-Based Program · Max 20 Students</p> -->
             <div class="lg-card">
-              <div class="wm-form-bar">Free 1:1 Program Consultation · Max 25 Students Per Cohort</div>
+              <div class="wm-form-bar">Free 1:1 Program Consultation · Max 20 Students Per Cohort</div>
               <div class="wm-form-body">
                 <form class="form_form" data-name="AI-Integrated Data Science Consultation Form" id="wf-form-Lead"
                   method="post" name="wf-form-Lead" novalidate>
@@ -5672,36 +5674,6 @@ window.BMA_CONFIG = {
                         <option value="professional">Working professional</option>
                         <option value="fresher">Graduate / Fresher</option>
                         <option value="student">College student</option>
-                      </select>
-                    </div>
-
-                    <div class="form_field-wrapper span-2">
-                      <label class="form_label" for="city">City</label>
-                      <input autocomplete="address-level2" class="form_input" data-name="City" id="city"
-                        maxlength="100" name="City" placeholder="Enter your city" required type="text" />
-                    </div>
-
-                    <div class="form_field-wrapper span-2">
-                      <label class="form_label" for="learning-commitment">Are you willing to dedicate time to learning, practising, 
-                        and working on live projects during the program?</label>
-                      <select class="form_input form_select" data-name="Learning Commitment" id="learning-commitment"
-                        name="Learning-Commitment" required>
-                        <option value="">Select your answer</option>
-                        <option value="fully-committed">Yes, I'm fully committed.</option>
-                        <option value="time-concerns">Yes, but I have time concerns.</option>
-                        <option value="not-sure">Not sure.</option>
-                      </select>
-                    </div>
-
-                    <div class="form_field-wrapper span-2">
-                      <label class="form_label" for="financial-preparedness">Are you financially prepared to invest in a career-focused, 
-                        industry-led program?</label>
-                      <select class="form_input form_select" data-name="Financial Preparedness"
-                        id="financial-preparedness" name="Financial-Preparedness" required>
-                        <option value="">Select your answer</option>
-                        <option value="ready-to-invest">Yes, I'm ready to invest.</option>
-                        <option value="needs-investment-plan">I'm willing to invest but need an investment plan</option>
-                        <option value="not-sure">Not sure.</option>
                       </select>
                     </div>
 
@@ -5780,6 +5752,35 @@ window.BMA_CONFIG = {
                         </select>
                       </div>
                     </div>
+
+                    <div class="form_field-wrapper span-2">
+                      <label class="form_label" for="city">City</label>
+                      <input autocomplete="address-level2" class="form_input" data-name="City" id="city"
+                        maxlength="100" name="City" placeholder="Enter your city" required type="text" />
+                    </div>
+
+                    <div class="form_field-wrapper span-2">
+                      <label class="form_label" for="learning-commitment">Can you commit time to learning, practice, and live projects? </label>
+                      <select class="form_input form_select" data-name="Learning Commitment" id="learning-commitment"
+                        name="Learning-Commitment" required>
+                        <option value="">Select your answer</option>
+                        <option value="fully-committed">Yes, I'm fully committed.</option>
+                        <option value="time-concerns">Yes, but I have time concerns.</option>
+                        <option value="not-sure">Not sure.</option>
+                      </select>
+                    </div>
+
+                    <div class="form_field-wrapper span-2">
+                      <label class="form_label" for="financial-preparedness">Are you financially ready to invest in your career growth? </label>
+                      <select class="form_input form_select" data-name="Financial Preparedness"
+                        id="financial-preparedness" name="Financial-Preparedness" required>
+                        <option value="">Select your answer</option>
+                        <option value="ready-to-invest">Yes, I'm ready to invest.</option>
+                        <option value="needs-investment-plan">I'm willing to invest but need an investment plan</option>
+                        <option value="not-sure">Not sure.</option>
+                      </select>
+                    </div>
+
 
                     <!-- <div class="form_field-wrapper">
                       <label class="form_label" for="batch-pref">Preferred schedule</label>
@@ -6012,6 +6013,39 @@ window.BMA_CONFIG = {
             execution. Every project follows a clear six-step cycle connecting business goals to deplyed software.</p>
         </div>
 
+        <div class="journey-track">
+          <article class="journey-step">
+            <span class="journey-badge">Learning Format</span>
+            <h3>Work as an AI Data Scientist Trainee</h3>
+            <p>Join the team from Day 1, contribute to live projects, work with real datasets, and build AI-powered data solutions using industry workflows.</p>
+          </article>
+          <article class="journey-step">
+            <span class="journey-badge">Applied Sprints</span>
+            <h3>Hackathons &amp; Practical Challenges</h3>
+            <p>Take on hands-on challenges and hackathons, applying data analytics, machine learning, and AI skills to solve practical problems individually and as a team.</p>
+          </article>
+          <article class="journey-step">
+            <span class="journey-badge">Field Exposure</span>
+            <h3>Industry Visits &amp; Team Retreats</h3>
+            <p>Experience industry environments through company visits, expert interactions, and team retreats that build collaboration, networking, and workplace awareness.</p>
+          </article>
+          <article class="journey-step">
+            <span class="journey-badge">Personalized Guidance</span>
+            <h3>One-to-One Mentorship</h3>
+            <p>Get individual mentor guidance, personalized feedback, and support to improve your technical skills, project execution, and problem-solving abilities.</p>
+          </article>
+          <article class="journey-step">
+            <span class="journey-badge">Proof of Work</span>
+            <h3>Portfolio, GitHub &amp; Work Experience Certificate</h3>
+            <p>Build a professional portfolio with live project contributions, GitHub repositories, dashboards, and AI applications. Receive a 3-Month Work Experience Certificate upon successful completion.</p>
+          </article>
+          <article class="journey-step">
+            <span class="journey-badge">Career Support</span>
+            <h3>Career Guidance &amp; Interview Preparation</h3>
+            <p>Prepare for industry opportunities with project-based interview practice, technical guidance, resume support, and communication development.</p>
+          </article>
+        </div>
+
         <!-- <div class="usp-grid-10">
           <article class="usp-card"><span class="usp-num">01</span>
             <h3>Day 1 Project Exposure</h3>
@@ -6068,33 +6102,6 @@ window.BMA_CONFIG = {
             to deployed software.</p>
         </div> -->
 
-        <ol class="journey-track">
-          <li class="journey-step"><span class="journey-badge">Step 01</span>
-            <h3>Understand the Business Problem</h3>
-            <p>Define the core business question, key stakeholders, and measurable success metrics before writing code.
-            </p>
-          </li>
-          <li class="journey-step"><span class="journey-badge">Step 02</span>
-            <h3>Explore and Manage Data</h3>
-            <p>Query, clean, transform, and join raw datasets using SQL, Excel, Power Query, and Python.</p>
-          </li>
-          <li class="journey-step"><span class="journey-badge">Step 03</span>
-            <h3>Analyse and Visualise Data</h3>
-            <p>Run Exploratory Data Analysis, statistical tests, and build clear Power BI and Python visualisations.</p>
-          </li>
-          <li class="journey-step"><span class="journey-badge">Step 04</span>
-            <h3>Build Machine Learning Models</h3>
-            <p>Engineer features, train supervised and unsupervised ML models, and evaluate with rigorous metrics.</p>
-          </li>
-          <li class="journey-step"><span class="journey-badge">Step 05</span>
-            <h3>Integrate AI/ML into Applications</h3>
-            <p>Connect trained models or suitable pre-built AI/ML models to Flask / FastAPI backends, APIs, and UIs.</p>
-          </li>
-          <li class="journey-step"><span class="journey-badge">Step 06</span>
-            <h3>Test, Deploy, and Present</h3>
-            <p>Validate outputs, manage versions on GitHub, deploy the application, and present your solution.</p>
-          </li>
-        </ol>
       </div>
     </section>
 
@@ -6508,53 +6515,13 @@ window.BMA_CONFIG = {
             </div>
             <div class="expert-body">
               <h3>Arvind P</h3>
-              <p class="role">Vice President, Startup TN</p>
+              <p class="role">Ex-Associate Vice President, Startup TN</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 10. INDUSTRY EXPOSURE (Pearl Grey) -->
-    <section class="wm-section wm-section-pearl" id="exposure" aria-labelledby="exposure-title">
-      <div class="wm-wrap">
-        <div class="wm-sec-head">
-          <span class="wm-eyebrow">Industry Readiness</span>
-          <h2 id="exposure-title">Go Beyond the Curriculum. <span class="wm-grad-text">Build Industry Readiness.</span>
-          </h2>
-          <p>Combine technical project building with real-world exposure, team collaboration, and structured portfolio
-            presentations.</p>
-        </div>
-
-        <div class="exposure-grid">
-          <article class="exposure-card"><span class="exposure-tag">Learning Format</span>
-            <h3>Industry-Led Experience</h3>
-            <p>Curriculum structured around practical business problem statements and industry workflows.</p>
-          </article>
-          <article class="exposure-card"><span class="exposure-tag">Applied Sprints</span>
-            <h3>Hackathons</h3>
-            <p>Hands-on hackathons to apply data exploration, ML modelling, and AI app integration under timelines.</p>
-          </article>
-          <article class="exposure-card"><span class="exposure-tag">Field Exposure</span>
-            <h3>Industry Visits &amp; Retreats</h3>
-            <p>Industry visits and cohort team activities that build collaborative habits and workplace perspective.</p>
-          </article>
-          <article class="exposure-card"><span class="exposure-tag">Communication</span>
-            <h3>Project Presentations</h3>
-            <p>Present analytical findings, model performance, and live application demos clearly.</p>
-          </article>
-          <article class="exposure-card"><span class="exposure-tag">Proof of Work</span>
-            <h3>Portfolio &amp; GitHub Profile</h3>
-            <p>Build clean GitHub repositories with structured documentation and reproducible notebooks.</p>
-          </article>
-          <article class="exposure-card"><span class="exposure-tag">Career Support</span>
-            <h3>Career Guidance &amp; Interview Prep</h3>
-            <p>Career guidance and interview preparation support, where available, focused on discussing your projects
-              clearly.</p>
-          </article>
-        </div>
-      </div>
-    </section>
 
     <!-- 13. THREE-MONTH ROADMAP (Charcoal) -->
     <!-- <section class="wm-section wm-section-charcoal" id="roadmap" aria-labelledby="roadmap-title">
@@ -6943,7 +6910,7 @@ window.BMA_CONFIG = {
             <summary>What are the weekday and weekend schedules?</summary>
             <div>
               <p>The Weekday Batch runs Monday to Friday for 2 hours per day. The Weekend Batch runs on Saturday from
-                11:00 AM to 4:00 PM (5 hours per week). Cohort size is capped at 25 students.</p>
+                11:00 AM to 4:00 PM (5 hours per week). Cohort size is capped at 20 students.</p>
             </div>
           </details>
           <details>
