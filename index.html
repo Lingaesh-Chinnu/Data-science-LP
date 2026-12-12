@@ -1774,6 +1774,73 @@ summary:focus-visible {
 }
 
 /* ===== Projects Section ===== */
+.project-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.project-benefit-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 200px;
+  padding: 24px;
+  background: #DCE6DF;
+  border: 1px solid rgba(24, 58, 46, 0.24);
+  border-top: 3px solid #16A36A;
+  border-radius: 12px;
+}
+
+.project-benefit-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(24, 58, 46, 0.24);
+  border-radius: 8px;
+  background: rgba(22, 163, 106, 0.12);
+  color: #183A2E;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.project-benefit-card h3 {
+  margin: 0 0 10px;
+  color: #202421;
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.project-benefit-card p {
+  margin: 0;
+  color: #202421;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+@media (max-width: 980px) {
+  .project-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .project-benefit-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .project-benefit-card {
+    min-height: 0;
+    padding: 22px;
+  }
+}
+
 .proj-steps {
   margin: 14px 0 0;
   padding: 0;
@@ -2763,10 +2830,6 @@ summary:focus-visible {
   .curr-topics {
     grid-template-columns: 1fr;
   }
-  .diff-grid {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
-  }
   .fee-shell {
     padding: 24px 18px;
   }
@@ -3583,6 +3646,21 @@ h1, h2, h3, h4,
 }
 
 @media (max-width: 600px) {
+  .difference-panel .diff-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .difference-panel .diff-card {
+    width: 100%;
+    min-width: 0;
+    padding: 24px 18px;
+  }
+
+  .difference-panel .diff-list {
+    gap: 16px;
+  }
+
   .wm-nav {
     background: rgba(11, 17, 32, 0.96);
   }
@@ -4608,21 +4686,20 @@ body {
 }
 
 @media (max-width: 600px) {
-  .lg-copy h1 {
-    font-size: min(50px, calc(8.9vw - 4.272px));
+  #hero-title {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(38px, 12.8vw, 50px);
     font-weight: 800;
-    line-height: 1.12;
+    line-height: 1.16;
     letter-spacing: -0.025em;
+    text-align: left;
+    text-wrap: balance;
   }
+
   #hero-title > .hero-title-line {
-    display: none;
-  }
-  #hero-title > .hero-title-mobile {
     display: block;
-  }
-  .hero-mobile-line {
-    display: block;
-    white-space: nowrap;
+    white-space: normal;
   }
 }
 
@@ -5172,9 +5249,21 @@ body {
 }
 
 #hero-title .hero-title-highlight {
+  position: relative;
+  z-index: 0;
   color: #6EE7B7 !important;
   -webkit-text-fill-color: #6EE7B7 !important;
-  text-shadow: 0 0 0.4em rgba(22, 163, 106, 0.3), 0 0 0.85em rgba(24, 100, 66, 0.2);
+  text-shadow: 0 0 0.3em rgba(22, 163, 106, 0.28), 0 0 0.7em rgba(24, 58, 46, 0.22);
+}
+
+#hero-title .hero-title-highlight::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -0.35em -0.45em;
+  background: radial-gradient(ellipse at center, rgba(22, 163, 106, 0.2) 0%, rgba(24, 58, 46, 0.14) 42%, transparent 76%);
+  filter: blur(9px);
+  pointer-events: none;
 }
 
 .ds-comparison-table th,
@@ -5598,12 +5687,7 @@ window.BMA_CONFIG = {
             </ul>
             <h1 id="hero-title">
               <span class="hero-title-line hero-title-light">Become an <span class="hero-title-highlight">AI Data Scientist</span> in just 3 Months with Stipend</span>
-              <!-- <span class="hero-title-line hero-title-accent">With Stipend</span> -->
-              <span class="hero-title-mobile">
-                <span class="hero-mobile-line hero-title-light">Become an <span class="hero-title-highlight">AI</span></span>
-                <span class="hero-mobile-line hero-title-light"><span class="hero-title-highlight">Data Scientist</span> in just 3</span>
-                <span class="hero-mobile-line hero-title-light">Months With a Stipend</span>
-              </span>
+              <!-- <span class="hero-title-line hero-title-accent">Learn, Build & Earn.</span> -->
             </h1>
             <p class="wm-lead">
               Learn by solving real-world problems, developing your own models, and integrating AI into functional
@@ -6468,42 +6552,50 @@ window.BMA_CONFIG = {
           <span class="wm-eyebrow wm-eyebrow-wine">Applied Project Experience</span>
           <h2 id="projects-title">Don't Just Learn Data Science. <span class="wm-grad-text">Experience How Real Projects
               Work.</span></h2>
-          <p>Work through structured project cycles from business problem framing to ML evaluation and AI application
-            integration.</p>
         </div>
 
-        <div class="proj-layout">
-          <div class="proj-list-card">
-            <h3>What You Practise Across Projects</h3>
-            <ul class="proj-steps">
-              <li>Business problem understanding</li>
-              <li>Dataset exploration</li>
-              <li>Problem identification</li>
-              <li>Data cleaning and analysis</li>
-              <li>Machine Learning model development</li>
-              <li>AI model integration</li>
-              <li>Team collaboration</li>
-              <li>Project documentation</li>
-              <li>Portfolio development</li>
-            </ul>
-          </div>
-
-          <div class="proj-highlights">
-            <article class="proj-hl-card"><b>4–5 Project Experiences</b>
-              <p>Multiple realistic assignments covering SQL/BI, Python EDA, ML modelling, and AI app integration.</p>
-            </article>
-            <article class="proj-hl-card"><b>Team + Individual Project Exposure</b>
-              <p>Collaborate in project teams on GitHub while delivering and presenting your individual contributions.
-              </p>
-            </article>
-            <article class="proj-hl-card"><b>Industry-Led Learning &amp; Experience Certificate</b>
-              <p>Receive a Project Experience Certificate upon successful completion alongside your Course Completion
-                Certificate.</p>
-            </article>
-          </div>
+        <div class="project-benefit-grid">
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">01</span> -->
+            <h3>3-Month Project Experience Certificate</h3>
+            <p>Gain documented project experience through your 3-month industry-led program.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">02</span> -->
+            <h3>2–3 Live Projects</h3>
+            <p>Build practical experience and strengthen your professional portfolio.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">03</span> -->
+            <h3>Resume, GitHub &amp; LinkedIn Makeover Training</h3>
+            <p>Learn how to present your skills, projects and professional profile effectively.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">04</span> -->
+            <h3>Career Guidance Sessions from Our HR Team</h3>
+            <p>Get career guidance and industry insights directly from our HR team.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">05</span> -->
+            <h3>Class Recordings</h3>
+            <p>Revisit recorded sessions and revise important concepts anytime.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">06</span> -->
+            <h3>Performance-Based Stipend</h3>
+            <p>Opportunity to earn a stipend for top-performing learners.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">07</span> -->
+            <h3>Direct Hiring Opportunity at Brand Monk</h3>
+            <p>Top-performing candidates may get an opportunity to join Brand Monk.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">08</span> -->
+            <h3>Team Lead Opportunity for the Next Cohort</h3>
+            <p>Get an opportunity to lead the next cohort based on your performance.</p>
+          </article>
         </div>
-        <p class="proj-note">Project participation forms part of an educational training program and does not constitute
-          formal employment or a job guarantee.</p>
       </div>
     </section>
 
