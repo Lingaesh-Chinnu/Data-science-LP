@@ -2764,7 +2764,8 @@ summary:focus-visible {
     grid-template-columns: 1fr;
   }
   .diff-grid {
-    gap: 12px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
   }
   .fee-shell {
     padding: 24px 18px;
@@ -4602,9 +4603,26 @@ body {
   }
 }
 
+.hero-title-mobile {
+  display: none;
+}
+
 @media (max-width: 600px) {
   .lg-copy h1 {
-    font-size: clamp(28px, 7vw, 38px);
+    font-size: min(50px, calc(8.9vw - 4.272px));
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+  }
+  #hero-title > .hero-title-line {
+    display: none;
+  }
+  #hero-title > .hero-title-mobile {
+    display: block;
+  }
+  .hero-mobile-line {
+    display: block;
+    white-space: nowrap;
   }
 }
 
@@ -5153,6 +5171,12 @@ body {
   border-radius: 0;
 }
 
+#hero-title .hero-title-highlight {
+  color: #6EE7B7 !important;
+  -webkit-text-fill-color: #6EE7B7 !important;
+  text-shadow: 0 0 0.4em rgba(22, 163, 106, 0.3), 0 0 0.85em rgba(24, 100, 66, 0.2);
+}
+
 .ds-comparison-table th,
 .ds-comparison-table td {
   border-bottom: 0 !important;
@@ -5573,8 +5597,13 @@ window.BMA_CONFIG = {
               <li>Students</li>
             </ul>
             <h1 id="hero-title">
-              <span class="hero-title-line hero-title-light">Become an AI Data Scientist in just 3 Months</span>
-              <span class="hero-title-line hero-title-accent">With Stipend</span>
+              <span class="hero-title-line hero-title-light">Become an <span class="hero-title-highlight">AI Data Scientist</span> in just 3 Months with Stipend</span>
+              <!-- <span class="hero-title-line hero-title-accent">With Stipend</span> -->
+              <span class="hero-title-mobile">
+                <span class="hero-mobile-line hero-title-light">Become an <span class="hero-title-highlight">AI</span></span>
+                <span class="hero-mobile-line hero-title-light"><span class="hero-title-highlight">Data Scientist</span> in just 3</span>
+                <span class="hero-mobile-line hero-title-light">Months With a Stipend</span>
+              </span>
             </h1>
             <p class="wm-lead">
               Learn by solving real-world problems, developing your own models, and integrating AI into functional
