@@ -5358,6 +5358,47 @@ body {
   }
 }
 
+.ds-visual {
+  background: #172126 !important;
+  border-color: #477565 !important;
+}
+
+.ds-visual .ds-visual-head > span:first-child,
+.ds-visual .ds-pipe-title {
+  color: #F1F5F3 !important;
+}
+
+.ds-visual .ds-visual-live,
+.ds-visual .ds-pipe-step,
+.ds-visual .ds-hero-metrics b {
+  color: #6EE7B7 !important;
+}
+
+.ds-visual .ds-visual-live {
+  background: transparent !important;
+}
+
+.ds-visual .ds-pipe-card {
+  background: #263C3D !important;
+  border-color: #477565 !important;
+  transition: transform 160ms ease;
+}
+
+.ds-visual .ds-pipe-sub,
+.ds-visual .ds-hero-metrics span {
+  color: #C5D0CA !important;
+}
+
+.ds-visual .ds-hero-metrics {
+  border-top-color: #477565;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ds-visual .ds-pipe-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
 #wf-form-Lead .form_label {
   font-family: var(--font-sans);
   font-size: 14px;
