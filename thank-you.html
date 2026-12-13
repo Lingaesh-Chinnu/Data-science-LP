@@ -84,7 +84,7 @@
       }
       if (s.communityUrl) {
         var c = document.getElementById('ty-community');
-        c.href = s.communityUrl; c.hidden = false;
+        c.href = s.communityUrl; if (s.communityLabel) c.textContent = s.communityLabel; c.hidden = false;
       }
     }).catch(function () {});
   })();
