@@ -6,47 +6,40 @@
   <meta name="theme-color" content="#111713"/>
   <meta name="robots" content="noindex, nofollow"/>
   <title>Data Science Consultation Reserved | Brand Monk Academy</title>
-  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon-bma.svg"/>
-  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png"/>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon-bma.svg"/>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap"/>
-  <link rel="stylesheet" href="css/v2.css?v=21"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap"/>
+  <link rel="stylesheet" href="css/styles.css?v=56"/>
+  <script src="js/site-config.js?v=4"></script>
+  <script src="js/tracking.js?v=2"></script>
+  <script src="js/leads.js?v=3"></script>
   <style>
-    body{background:#111713;color:#f2f7f3}
-    .top{background:#111713;border-bottom-color:rgba(190,220,202,.14)}
-    .brand{background:#eff7f1}
-    .callbtn{background:rgba(43,122,75,.22);border-color:rgba(166,211,183,.35)}
-    .ty{padding:64px 0 42px;text-align:center;background:linear-gradient(145deg,#101512 0%,#17231c 68%,#101512 100%)}
+    body{background:#111713;color:#f4f8f5}
+    .ty-hero{padding:64px 0 48px;text-align:center;background:radial-gradient(ellipse at 50% 0,rgba(43,122,75,.22),transparent 58%),linear-gradient(145deg,#101512 0%,#17231c 68%,#101512 100%)}
+    .ty-hero .wm-wrap,.ty-next .wm-wrap{width:min(100% - 32px,1120px);margin-inline:auto}
     .ty-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid rgba(166,211,183,.52);color:#c8ead5;font-size:13.5px;font-weight:700;background:rgba(43,122,75,.18);clip-path:polygon(8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%,0 8px)}
-    .ty h1{font-size:clamp(32px,4.8vw,52px);line-height:1.08;margin:20px auto 0;max-width:900px;text-wrap:balance;color:#f4f8f5}
-    .ty-lead{color:#dce8df;font-size:18px;max-width:700px;margin:16px auto 0}
-    .ty-lead b{color:#f4f8f5}
-    .ty-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:32px}
-    .ty-actions .btn{min-height:54px;border-radius:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);box-shadow:none;text-transform:none}
-    .ty-community{background:#2b7a4b;color:#f4f8f5;border-color:#2b7a4b}
-    .ty-community:hover{background:#338d59}
-    .ty-brochure{background:#bfe4cd;color:#102117;border-color:#bfe4cd}
-    .ty-brochure:hover{background:#d0efdc}
-    .ty-actions .btn-alt{background:rgba(17,23,19,.78);color:#f4f8f5;border-color:#3e5146}
-    .ty-actions .btn-alt:hover{background:#1c2921;border-color:#a6d3b7}
-    .ty-next{padding:56px 0 92px;background:#111713;color:#f4f8f5}
-    .ty-next h2{text-align:center;font-size:clamp(24px,3.2vw,34px);margin:0 0 28px;color:#f4f8f5}
+    .ty-hero h1{font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.035em;margin:20px auto 0;max-width:900px;color:#f4f8f5;text-wrap:balance}
+    .ty-hero .ty-intro{color:#dce8df;font-size:18px;line-height:1.65;max-width:720px;margin:18px auto 0}
+    .ty-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin:32px auto 0}
+    .ty-actions .wm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 22px;border-radius:0;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);box-shadow:none;text-align:center;text-transform:none;letter-spacing:normal}
+    .ty-community{background:#2b7a4b!important;color:#f4f8f5!important;border-color:#2b7a4b!important}
+    .ty-community:hover{background:#338d59!important}
+    .ty-brochure{background:#bfe4cd!important;color:#102117!important;border-color:#bfe4cd!important}
+    .ty-brochure:hover{background:#d0efdc!important}
+    .ty-call{background:rgba(17,23,19,.78)!important;color:#f4f8f5!important;border:1px solid #3e5146!important}
+    .ty-call:hover{background:#1c2921!important;border-color:#a6d3b7!important}
+    .ty-next{padding:56px 0 76px;background:#111713;color:#f4f8f5;border-top:1px solid rgba(190,220,202,.12)}
+    .ty-next h2{text-align:center;font-size:clamp(26px,3.2vw,36px);line-height:1.2;margin:0 0 30px;color:#f4f8f5}
     .ty-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:st}
-    .ty-steps li{background:#171f1a;border:1px solid #405148;border-top:3px solid #65a87d;padding:24px 22px;box-shadow:0 12px 30px -18px rgba(0,0,0,.55);clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
-    .ty-steps li::before{counter-increment:st;content:"0" counter(st);display:inline-grid;place-items:center;padding:4px 10px;background:#65a87d;color:#102117;font-weight:700;font-family:'Space Grotesk',sans-serif;font-size:12px;margin-bottom:14px;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)}
-    .ty-steps h3{font-size:19px;margin:0 0 8px;color:#f4f8f5}
-    .ty-steps p{color:#c6d3c9;font-size:14.5px;margin:0}
+    .ty-steps li{min-width:0;background:#171f1a;border:1px solid #405148;border-top:3px solid #65a87d;padding:26px 24px;box-shadow:0 12px 30px -18px rgba(0,0,0,.55);clip-path:polygon(0 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%)}
+    .ty-steps li::before{counter-increment:st;content:"0" counter(st);display:inline-grid;place-items:center;padding:5px 11px;background:#65a87d;color:#102117;font-weight:700;font-family:'Space Grotesk',sans-serif;font-size:12px;margin-bottom:16px;clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px)}
+    .ty-steps h3{font-size:19px;line-height:1.3;margin:0 0 9px;color:#f4f8f5}
+    .ty-steps p{color:#c6d3c9;font-size:14.5px;line-height:1.65;margin:0}
     .ty-back{display:block;text-align:center;margin-top:34px;color:#bfe4cd;font-weight:700;text-decoration:none}
     .ty-back:hover{text-decoration:underline}
-    @media (max-width:640px){
-      .ty{padding:40px 0 32px}
-      .ty-lead{font-size:16px}
-      .ty-actions{flex-direction:column}
-      .ty-actions .btn{width:100%}
-      .ty-steps{grid-template-columns:1fr}
-      .ty-next{padding:40px 0 64px}
-    }
+    @media (max-width:640px){.ty-hero{padding:42px 0 36px}.ty-hero .ty-intro{font-size:16px}.ty-actions{flex-direction:column;max-width:480px}.ty-actions .wm-btn{width:100%}.ty-next{padding:40px 0 60px}.ty-steps{grid-template-columns:1fr;gap:14px}.ty-steps li{padding:22px}}
   </style>
   <script src="../js/site-config.js?v=4"></script>
   <script src="js/v2-config.js?v=4"></script>
@@ -64,74 +57,63 @@
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1214721039624771&amp;ev=PageView&amp;noscript=1"/></noscript>
-<div class="top">
-  <header class="navcard">
-    <a class="brand" href="./" aria-label="Back to the AI-Integrated Data Science program page">
-      <img src="../assets/brand-monk-academy.png" alt="Brand Monk Academy" width="128" height="83" decoding="async"/>
-    </a>
-    <div class="nav-act">
-      <a class="callbtn" href="tel:+919342258744" aria-label="Call admissions at +91 93422 58744"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z" fill="currentColor"/></svg>Call now</a>
+  <header class="wm-nav" role="banner">
+    <div class="wm-navcard">
+      <a class="wm-brand" href="./" aria-label="Back to the AI-Integrated Data Science program page">
+        <img src="assets/brand-monk-academy.png" alt="Brand Monk Academy logo" width="128" height="78" decoding="async"/>
+      </a>
     </div>
   </header>
-</div>
 
-<main>
-  <section class="ty">
-    <div class="wrap">
-      <span class="ty-badge">✓ Request received</span>
-      <h1 id="ty-title">Your free 1:1 Data Science consultation is reserved</h1>
-      <p class="ty-lead" id="ty-lead">A Brand Monk Academy program advisor will contact you through <b>WhatsApp</b> to discuss your free 1:1 consultation for the 3-month AI Integrated Data Science Program.</p>
-      <div class="ty-actions" id="ty-actions">
-        <a class="btn ty-community" id="ty-community" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Brochure &amp; Syllabus on Whatsapp</a>
-        <!-- <a class="btn ty-brochure" id="ty-brochure" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Program Brochure &amp; Syllabus</a> -->
-        <a class="btn btn-alt" href="tel:+919342258744">Call +91 93422 58744</a>
+  <main>
+    <section class="ty-hero">
+      <div class="wm-wrap">
+        <span class="ty-badge">✓ Request received</span>
+        <h1 id="ty-title">Your Free 1:1 Data Science Consultation Is Reserved.</h1>
+        <p class="ty-intro" id="ty-sub">Your free 1:1 consultation for the 3-month AI Integrated Data Science Program has been reserved. Our program advisor will contact you through WhatsApp to share the program details.</p>
+        <div class="ty-actions">
+          <a class="wm-btn ty-community" id="ty-community" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Brochure &amp; Syllabus on Whatsapp</a>
+          <!-- <a class="wm-btn ty-brochure" id="ty-brochure" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Program Brochure &amp; Syllabus on WhatsApp</a> -->
+          <a class="wm-btn ty-call" href="tel:+919342258744">Call +91 93422 58744</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="ty-next" id="ty-next">
-    <div class="wrap">
-      <h2>What happens next</h2>
-      <ol class="ty-steps" id="ty-steps">
-        <li><h3>Our Advisor Reaches Out</h3><p>Our program advisor will contact you through WhatsApp and share the program details.</p></li>
-        <li><h3>Your 1:1 Career Consultation</h3><p>Discuss your background, career goals and learning expectations with our program advisor.</p></li>
-        <li><h3>Begin Your Data Science Journey</h3><p>Get guidance on the next steps, program structure and cohort enrollment.</p></li>
-      </ol>
-      <a class="ty-back" href="./">← Back to the program page</a>
-    </div>
-  </section>
-</main>
+    <section class="ty-next">
+      <div class="wm-wrap">
+        <h2>What happens next</h2>
+        <ol class="ty-steps">
+          <li><h3>Our Advisor Reaches Out</h3><p>Our program advisor will contact you through WhatsApp and share the program details.</p></li>
+          <li><h3>Your 1:1 Career Consultation</h3><p>Discuss your background, career goals and learning expectations with our program advisor.</p></li>
+          <li><h3>Begin Your Data Science Journey</h3><p>Get guidance on the next steps, program structure and cohort enrollment.</p></li>
+        </ol>
+        <a class="ty-back" href="./">← Back to the program page</a>
+      </div>
+    </section>
+  </main>
 
-<script>
-(function () {
-  var cfg = window.BMA_CONFIG || {};
-  var waBase = 'https://wa.me/' + (cfg.whatsappNumber || '919342837194') + '?text=';
-  function el(id) { return document.getElementById(id); }
-  var lead = null;
-  try { lead = JSON.parse(sessionStorage.getItem('bma_last_lead') || 'null'); } catch (e) {}
-  var first = lead && lead.name ? String(lead.name).split(/\s+/)[0] : '';
-  var ref = lead && lead.leadId ? ' (ref ' + lead.leadId.slice(-6).toUpperCase() + ')' : '';
+  <script>
+  (function () {
+    var whatsappNumber = '919342258744';
+    var wa = 'https://wa.me/' + whatsappNumber + '?text=';
+    var lead = null;
+    try { lead = JSON.parse(sessionStorage.getItem('bma_last_lead') || 'null'); } catch (e) {}
 
-  if (first) el('ty-title').textContent = 'Thanks, ' + first + '! Your Free 1:1 Data Science Consultation Is Reserved.';
+    var name = lead && lead.name ? String(lead.name).trim() : '';
+    var first = name ? name.split(/\s+/)[0] : '';
+    var communityMsg = 'Hi, please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
+    var brochureMsg = 'Hi, please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
+    if (first) {
+      document.getElementById('ty-title').textContent = 'Thanks, ' + first + '! Your Free 1:1 Data Science Consultation Is Reserved.';
+      communityMsg = 'Hi, I am ' + name + '. Please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
+      brochureMsg = 'Hi, I am ' + name + '. Please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
+    }
+    document.getElementById('ty-community').href = wa + encodeURIComponent(communityMsg);
+    document.getElementById('ty-brochure').href = wa + encodeURIComponent(brochureMsg);
 
-  var grade = lead && lead.grade;
-  if (lead && !lead.bot && grade === 'C') {
-    el('ty-lead').textContent = 'Thanks for sharing your timing honestly. You can explore the AI Integrated Data Science program details right away while your consultation request stays on file.';
-  } else if (lead && !lead.bot) {
-    el('ty-lead').textContent = 'A Brand Monk Academy program advisor will contact you through WhatsApp to discuss your free 1:1 consultation for the 3-month AI Integrated Data Science Program.';
-  } else if (lead && lead.bot) {
-    el('ty-lead').textContent = 'Thank you. Our admissions team will be in touch.';
-  }
-
-  var brochureMsg = lead && lead.name
-    ? 'Hi, I am ' + lead.name + ref + '. Please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.'
-    : 'Hi, please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
-  el('ty-brochure').href = waBase + encodeURIComponent(brochureMsg);
-  el('ty-community').href = 'https://wa.me/' + (cfg.whatsappNumber || '919342258744');
-
-  if (lead && window.BMA && window.BMA.trackApplication) window.BMA.trackApplication(lead);
-  if (window.BMA && window.BMA.flushPendingLeads) window.BMA.flushPendingLeads();
-})();
-</script>
+    if (lead && lead.leadId && window.BMA && window.BMA.trackLead) window.BMA.trackLead(lead);
+    if (window.BMA && window.BMA.flushPendingLeads) window.BMA.flushPendingLeads();
+  })();
+  </script>
 </body>
 </html>
