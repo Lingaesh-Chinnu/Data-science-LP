@@ -7,8 +7,8 @@
   <meta name="theme-color" content="#202421" />
   <title>AI-Integrated Data Science Program (3 Months) | Brand Monk Academy</title>
   <meta name="description"
-    content="Brand Monk Academy's 3-month industry-led, project-based AI-Integrated Data Science Program. Learn SQL, Excel, Power BI, Python, Statistics, Machine Learning, and AI-powered application integration across 4–5 project experiences. Online &amp; Offline." />
-  <meta name="keywords"
+    content="Brand Monk Academy's 3-month industry-led, project-based AI-Integrated Data Science Program. Learn SQL, Excel, Power BI, Python, Statistics, Machine Learning, and AI-powered application integration across 2-3. Online &amp; Offline." />
+  <meta name="keywords"--
     content="AI-Integrated Data Science, Data Science course India, project-based Data Science program, SQL Excel Power BI Python Machine Learning course, AI application integration, Brand Monk Academy, Coimbatore Data Science course, Chennai Data Science course" />
   <meta name="author" content="Brand Monk Academy" />
   <meta name="publisher" content="Brand Monk Academy" />
@@ -28,7 +28,7 @@
   <meta property="og:title"
     content="AI-Integrated Data Science Program — 3-Month Project-Based Learning | Brand Monk Academy" />
   <meta property="og:description"
-    content="Learn Data Science by solving real-world problems, developing Machine Learning models, and integrating AI into functional applications across 4–5 project experiences." />
+    content="Learn Data Science by solving real-world problems, developing Machine Learning models, and integrating AI into functional applications across 2–3 project experiences." />
   <meta property="og:image" content="https://brandmonkacademy.com/assets/brand-monk-academy.png" />
   <meta property="og:image:alt" content="Brand Monk Academy — AI-Integrated Data Science Program" />
 
@@ -1774,6 +1774,73 @@ summary:focus-visible {
 }
 
 /* ===== Projects Section ===== */
+.project-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.project-benefit-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 200px;
+  padding: 24px;
+  background: #DCE6DF;
+  border: 1px solid rgba(24, 58, 46, 0.24);
+  border-top: 3px solid #16A36A;
+  border-radius: 12px;
+}
+
+.project-benefit-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-bottom: 18px;
+  border: 1px solid rgba(24, 58, 46, 0.24);
+  border-radius: 8px;
+  background: rgba(22, 163, 106, 0.12);
+  color: #183A2E;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.project-benefit-card h3 {
+  margin: 0 0 10px;
+  color: #202421;
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1.3;
+}
+
+.project-benefit-card p {
+  margin: 0;
+  color: #202421;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+@media (max-width: 980px) {
+  .project-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .project-benefit-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .project-benefit-card {
+    min-height: 0;
+    padding: 22px;
+  }
+}
+
 .proj-steps {
   margin: 14px 0 0;
   padding: 0;
@@ -2763,9 +2830,6 @@ summary:focus-visible {
   .curr-topics {
     grid-template-columns: 1fr;
   }
-  .diff-grid {
-    gap: 12px;
-  }
   .fee-shell {
     padding: 24px 18px;
   }
@@ -3582,6 +3646,21 @@ h1, h2, h3, h4,
 }
 
 @media (max-width: 600px) {
+  .difference-panel .diff-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .difference-panel .diff-card {
+    width: 100%;
+    min-width: 0;
+    padding: 24px 18px;
+  }
+
+  .difference-panel .diff-list {
+    gap: 16px;
+  }
+
   .wm-nav {
     background: rgba(11, 17, 32, 0.96);
   }
@@ -4602,9 +4681,25 @@ body {
   }
 }
 
+.hero-title-mobile {
+  display: none;
+}
+
 @media (max-width: 600px) {
-  .lg-copy h1 {
-    font-size: clamp(28px, 7vw, 38px);
+  #hero-title {
+    width: 100%;
+    max-width: 100%;
+    font-size: clamp(38px, 12.8vw, 50px);
+    font-weight: 800;
+    line-height: 1.16;
+    letter-spacing: -0.025em;
+    text-align: left;
+    text-wrap: balance;
+  }
+
+  #hero-title > .hero-title-line {
+    display: block;
+    white-space: normal;
   }
 }
 
@@ -5153,6 +5248,24 @@ body {
   border-radius: 0;
 }
 
+#hero-title .hero-title-highlight {
+  position: relative;
+  z-index: 0;
+  color: #6EE7B7 !important;
+  -webkit-text-fill-color: #6EE7B7 !important;
+  text-shadow: 0 0 0.3em rgba(22, 163, 106, 0.28), 0 0 0.7em rgba(24, 58, 46, 0.22);
+}
+
+#hero-title .hero-title-highlight::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -0.35em -0.45em;
+  background: radial-gradient(ellipse at center, rgba(22, 163, 106, 0.2) 0%, rgba(24, 58, 46, 0.14) 42%, transparent 76%);
+  filter: blur(9px);
+  pointer-events: none;
+}
+
 .ds-comparison-table th,
 .ds-comparison-table td {
   border-bottom: 0 !important;
@@ -5244,6 +5357,78 @@ body {
       url("assets/ds/1ef34cec74-6aaa947a8312a9080638ecef_bg-fde-new.avif");
   }
 }
+
+.ds-visual {
+  background: #172126 !important;
+  border-color: #477565 !important;
+}
+
+.ds-visual .ds-visual-head > span:first-child,
+.ds-visual .ds-pipe-title {
+  color: #F1F5F3 !important;
+}
+
+.ds-visual .ds-visual-live,
+.ds-visual .ds-pipe-step,
+.ds-visual .ds-hero-metrics b {
+  color: #6EE7B7 !important;
+}
+
+.ds-visual .ds-visual-live {
+  background: transparent !important;
+}
+
+.ds-visual .ds-pipe-card {
+  background: #263C3D !important;
+  border-color: #477565 !important;
+  transition: transform 160ms ease;
+}
+
+.ds-visual .ds-pipe-sub,
+.ds-visual .ds-hero-metrics span {
+  color: #C5D0CA !important;
+}
+
+.ds-visual .ds-hero-metrics {
+  border-top-color: #477565;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .ds-visual .ds-pipe-card:hover {
+    transform: translateY(-2px);
+  }
+}
+
+#wf-form-Lead .form_label {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+#wf-form-Lead .submit-btn {
+  text-transform: none;
+}
+
+#register-form .lg-card {
+  background-color: rgba(30, 105, 75, 0.58) !important;
+  background-image: none !important;
+  border-color: rgba(110, 231, 183, 0.20) !important;
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+
+#register-form .form_label,
+#register-form .heading-style-h5 {
+  color: #F1F5F3 !important;
+}
+
+#register-form .lg-form-sub,
+#register-form .lg-stepnote {
+  color: #D5E2DA !important;
+}
   </style>
 
   <!-- Structured Data Graph -->
@@ -5262,7 +5447,7 @@ body {
         },
         "description": "Brand Monk Academy offers industry-led AI-Integrated Data Science and technology programs in Online and Offline modes across Coimbatore and Chennai. Over 1,00,000 learners trained since 2018.",
         "foundingDate": "2018-01-01",
-        "telephone": "+91-9342837194",
+        "telephone": "+91-9342258744",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "2nd Floor, Door 24, E Venkatasamy Rd, R.S. Puram",
@@ -5340,7 +5525,7 @@ window.BMA_CONFIG = {
   metaPixelId: '1214721039624771',
 
   // WhatsApp number for the thank-you page (country code, digits only).
-  whatsappNumber: '919342837194'
+  whatsappNumber: '919342258744'
 };
 
   </script>
@@ -5470,7 +5655,7 @@ window.BMA_CONFIG = {
       </nav>
       <div class="wm-navact">
         <a class="wm-btn wm-nav-consult" href="#register-form">Book 1:1 Consultation</a>
-        <a class="wm-callbtn" href="tel:+919342837194" aria-label="Call Brand Monk Academy at +91 93428 37194">
+        <a class="wm-callbtn" href="tel:+919342258744" aria-label="Call Brand Monk Academy at +91 93422 58744">
           <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
             <path
               d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"
@@ -5573,8 +5758,8 @@ window.BMA_CONFIG = {
               <li>Students</li>
             </ul>
             <h1 id="hero-title">
-              <span class="hero-title-line hero-title-light">Become an AI Data Scientist in just 3 Months</span>
-              <span class="hero-title-line hero-title-accent">With Stipend</span>
+              <span class="hero-title-line hero-title-light">Become an <span class="hero-title-highlight">AI Data Scientist</span> in just 3 Months with Stipend</span>
+              <!-- <span class="hero-title-line hero-title-accent">Learn, Build & Earn.</span> -->
             </h1>
             <p class="wm-lead">
               Learn by solving real-world problems, developing your own models, and integrating AI into functional
@@ -5591,7 +5776,7 @@ window.BMA_CONFIG = {
               <li>Project Exposure from Day 1</li>
               <li>Industry-Led Curriculum</li>
               <li>AI-Assisted Learning</li>
-              <li>4–5 Project Experiences</li>
+              <li>2–3 Project Experiences</li>
               <li>Online &amp; Offline Learning</li>
             </ul>
 
@@ -5631,7 +5816,7 @@ window.BMA_CONFIG = {
               </ol>
               <div class="ds-hero-metrics">
                 <div><b>3 Months</b><span>12-Week Program</span></div>
-                <div><b>4–5 Projects</b><span>Team + Individual</span></div>
+                <div><b>2-3 Projects</b><span>Team + Individual</span></div>
                 <div><b>20 Students</b><span>Max Cohort Cap</span></div>
               </div>
             </div>
@@ -5641,11 +5826,11 @@ window.BMA_CONFIG = {
           <div class="lg-form" id="register-form">
             <!-- <p class="lg-first">3-Month Industry-Led, Project-Based Program · Max 20 Students</p> -->
             <div class="lg-card">
-              <div class="wm-form-bar">Free 1:1 Program Consultation · Max 20 Students Per Cohort</div>
+              <div class="wm-form-bar">Free 1:1 program consultation · Max 20 students per cohort</div>
               <div class="wm-form-body">
                 <form class="form_form" data-name="AI-Integrated Data Science Consultation Form" id="wf-form-Lead"
                   method="post" name="wf-form-Lead" novalidate>
-                  <h2 class="heading-style-h5">Check if you qualify for Cohort</h2>
+                  <h2 class="heading-style-h5">Check if you qualify for the cohort</h2>
                   <p class="lg-form-sub">Book a free 1:1 call with our expert data scientist program advisor. Takes
                     under a minute.</p>
                   <div class="lg-fields">
@@ -5760,7 +5945,7 @@ window.BMA_CONFIG = {
                     </div>
 
                     <div class="form_field-wrapper span-2">
-                      <label class="form_label" for="learning-commitment">Can you commit time to learning, practice, and live projects? </label>
+                      <label class="form_label" for="learning-commitment">Can you commit time to learning, practice, and live projects?</label>
                       <select class="form_input form_select" data-name="Learning Commitment" id="learning-commitment"
                         name="Learning-Commitment" required>
                         <option value="">Select your answer</option>
@@ -5771,7 +5956,7 @@ window.BMA_CONFIG = {
                     </div>
 
                     <div class="form_field-wrapper span-2">
-                      <label class="form_label" for="financial-preparedness">Are you financially ready to invest in your career growth? </label>
+                      <label class="form_label" for="financial-preparedness">Are you financially ready to invest in your career growth?</label>
                       <select class="form_input form_select" data-name="Financial Preparedness"
                         id="financial-preparedness" name="Financial-Preparedness" required>
                         <option value="">Select your answer</option>
@@ -5803,19 +5988,19 @@ window.BMA_CONFIG = {
                       <!-- </select>
                     </div> -->
 
-                    <button class="submit-btn" type="submit">Book Your Slot</button>
+                    <button class="submit-btn" type="submit">Book your slot</button>
                     <p class="lg-stepnote">Online &amp; Offline learning · Weekday &amp; Weekend batches</p>
                   </div>
                 </form>
                 <div class="w-form-done" role="status" aria-live="polite">
                   <div>Thank you! Your free 1:1 consultation request is received. A Brand Monk Academy program advisor
                     will connect with you shortly, or <a id="wa-direct-link"
-                      href="https://wa.me/919342837194?text=Hi%20Brand%20Monk%20Academy%2C%20I%20would%20like%20details%20about%20the%203-Month%20AI-Integrated%20Data%20Science%20Program."
+                      href="https://wa.me/919342258744?text=Hi%20Brand%20Monk%20Academy%2C%20I%20would%20like%20details%20about%20the%203-Month%20AI-Integrated%20Data%20Science%20Program."
                       rel="noopener noreferrer" target="_blank">message us on WhatsApp now</a>.</div>
                 </div>
                 <div class="w-form-fail" role="alert">
-                  <div>Please check your details and try again, or call us directly at <a href="tel:+919342837194">+91
-                      93428 37194</a>.</div>
+                  <div>Please check your details and try again, or call us directly at <a href="tel:+919342258744">+91
+                      93422 58744</a>.</div>
                 </div>
               </div>
             </div>
@@ -5841,7 +6026,7 @@ window.BMA_CONFIG = {
       <div class="wm-wrap">
         <!-- Part 1: Why AI-Integrated Data Science? -->
         <div class="wm-sec-head ds-intro-head">
-          <span class="wm-eyebrow">Why <span class="wm-grad-text">AI-Integrated Data Science</span>?</span>
+          <span class="wm-eyebrow">Why AI-Integrated Data Science?</span>
           <h2 id="problem-title">Data Science Is Evolving. <span class="wm-grad-text">Your Skills Should Too.</span>
           </h2>
           <p>Data Science is no longer just about analysing historical data or building dashboards. Businesses
@@ -6007,8 +6192,7 @@ window.BMA_CONFIG = {
       <div class="wm-wrap">
         <div class="wm-sec-head">
           <span class="wm-eyebrow">Program Highlights</span>
-          <h2 id="usps-title">Not Just Another Data Science Course. <span class="wm-grad-text">Experience 
-            WORK FIRST METHODOLOGY.</span></h2>
+          <h2 id="usps-title">Don't Just Learn. Experience Our <span class="wm-grad-text">WORK FIRST METHODOLOGY.</span></h2>
           <p>This is not a conventional classroom-based training program. Every element is built around practical
             execution. Every project follows a clear six-step cycle connecting business goals to deplyed software.</p>
         </div>
@@ -6060,7 +6244,7 @@ window.BMA_CONFIG = {
             <p>Use AI tools to accelerate coding, debugging, research, and documentation.</p>
           </article>
           <article class="usp-card"><span class="usp-num">04</span>
-            <h3>4–5 Project Experiences</h3>
+            <h3>2–3 Project Experiences</h3>
             <p>Build practical depth and portfolio proof across multiple end-to-end projects.</p>
           </article>
           <article class="usp-card"><span class="usp-num">05</span>
@@ -6439,42 +6623,50 @@ window.BMA_CONFIG = {
           <span class="wm-eyebrow wm-eyebrow-wine">Applied Project Experience</span>
           <h2 id="projects-title">Don't Just Learn Data Science. <span class="wm-grad-text">Experience How Real Projects
               Work.</span></h2>
-          <p>Work through structured project cycles from business problem framing to ML evaluation and AI application
-            integration.</p>
         </div>
 
-        <div class="proj-layout">
-          <div class="proj-list-card">
-            <h3>What You Practise Across Projects</h3>
-            <ul class="proj-steps">
-              <li>Business problem understanding</li>
-              <li>Dataset exploration</li>
-              <li>Problem identification</li>
-              <li>Data cleaning and analysis</li>
-              <li>Machine Learning model development</li>
-              <li>AI model integration</li>
-              <li>Team collaboration</li>
-              <li>Project documentation</li>
-              <li>Portfolio development</li>
-            </ul>
-          </div>
-
-          <div class="proj-highlights">
-            <article class="proj-hl-card"><b>4–5 Project Experiences</b>
-              <p>Multiple realistic assignments covering SQL/BI, Python EDA, ML modelling, and AI app integration.</p>
-            </article>
-            <article class="proj-hl-card"><b>Team + Individual Project Exposure</b>
-              <p>Collaborate in project teams on GitHub while delivering and presenting your individual contributions.
-              </p>
-            </article>
-            <article class="proj-hl-card"><b>Industry-Led Learning &amp; Experience Certificate</b>
-              <p>Receive a Project Experience Certificate upon successful completion alongside your Course Completion
-                Certificate.</p>
-            </article>
-          </div>
+        <div class="project-benefit-grid">
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">01</span> -->
+            <h3>3-Month Project Experience Certificate</h3>
+            <p>Gain documented project experience through your 3-month industry-led program.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">02</span> -->
+            <h3>2–3 Live Projects</h3>
+            <p>Build practical experience and strengthen your professional portfolio.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">03</span> -->
+            <h3>Resume, GitHub &amp; LinkedIn Makeover Training</h3>
+            <p>Learn how to present your skills, projects and professional profile effectively.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">04</span> -->
+            <h3>Career Guidance Sessions from Our HR Team</h3>
+            <p>Get career guidance and industry insights directly from our HR team.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">05</span> -->
+            <h3>Class Recordings</h3>
+            <p>Revisit recorded sessions and revise important concepts anytime.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">06</span> -->
+            <h3>Performance-Based Stipend</h3>
+            <p>Opportunity to earn a stipend for top-performing learners.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">07</span> -->
+            <h3>Direct Hiring Opportunity at Brand Monk</h3>
+            <p>Top-performing candidates may get an opportunity to join Brand Monk.</p>
+          </article>
+          <article class="project-benefit-card">
+            <!-- <span class="project-benefit-number" aria-hidden="true">08</span> -->
+            <h3>Team Lead Opportunity for the Next Cohort</h3>
+            <p>Get an opportunity to lead the next cohort based on your performance.</p>
+          </article>
         </div>
-        <p class="proj-note">Project participation forms part of an educational training program and does not constitute
-          formal employment or a job guarantee.</p>
       </div>
     </section>
 
@@ -6637,7 +6829,7 @@ window.BMA_CONFIG = {
         <div class="cohort-facts-bar">
           <div class="cohort-fact"><b>3 Months</b><span>Program Duration</span></div>
           <div class="cohort-fact"><b>Online &amp; Offline</b><span>Learning Mode</span></div>
-          <div class="cohort-fact"><b>25 Students</b><span>Maximum Cohort Size</span></div>
+          <div class="cohort-fact"><b>20 Students</b><span>Maximum Cohort Size</span></div>
         </div>
 
         <div class="campus-row">
@@ -6645,14 +6837,14 @@ window.BMA_CONFIG = {
             <span class="tagline">Offline · Head Office</span>
             <h3>Coimbatore (R.S. Puram)</h3>
             <address>Brand Monk Academy, 2nd Floor, Door 24, E Venkatasamy Rd, R.S. Puram, Coimbatore 641002</address>
-            <p>Mon–Sat, 9 AM – 8 PM · <a href="tel:+919342837194">+91 93428 37194</a></p>
+            <p>Mon–Sat, 9 AM – 8 PM · <a href="tel:+919342258744">+91 93422 58744</a></p>
           </article>
           <article class="campus-card">
             <span class="tagline">Offline · Chennai Campus</span>
             <h3>Chennai (Valasaravakkam)</h3>
             <address>Brand Monk Academy, 3rd Floor, Naturals Upstairs, 1, Prakasam Road, Arcot Rd, Valasaravakkam,
               Chennai 600087</address>
-            <p>Mon–Sat, 9 AM – 8 PM · <a href="tel:+919342837194">+91 93428 37194</a></p>
+            <p>Mon–Sat, 9 AM – 8 PM · <a href="tel:+919342258744">+91 93422 58744</a></p>
           </article>
           <article class="campus-card">
             <span class="tagline">Live Online · Across India</span>
@@ -6723,7 +6915,7 @@ window.BMA_CONFIG = {
           </article>
           <article class="outcome-card">
             <h3>Team &amp; Individual Project Exposure</h3>
-            <p>Demonstrate both collaborative teamwork and individual ownership across 4–5 project experiences.</p>
+            <p>Demonstrate both collaborative teamwork and individual ownership across 2–3 project experiences.</p>
           </article>
           <article class="outcome-card">
             <h3>Portfolio Projects on GitHub</h3>
@@ -6877,7 +7069,7 @@ window.BMA_CONFIG = {
           <details>
             <summary>How many projects will I experience?</summary>
             <div>
-              <p>Students complete 4–5 project experiences combining team collaboration and individual project
+              <p>Students complete 2–3 project experiences combining team collaboration and individual project
                 contributions, documented on GitHub.</p>
             </div>
           </details>
@@ -6982,7 +7174,7 @@ window.BMA_CONFIG = {
       </nav>
       <div class="fs-contact">
         <h3>Contact</h3>
-        <p><a href="tel:+919342837194">+91 93428 37194</a> · Call / WhatsApp</p>
+        <p><a href="tel:+919342258744">+91 93422 58744</a> · Call / WhatsApp</p>
         <p>Coimbatore · Chennai · Live Online</p>
         <div class="fs-social">
           <a href="https://brandmonkacademy.com/" rel="noopener noreferrer" target="_blank">Website</a>
@@ -7001,7 +7193,7 @@ window.BMA_CONFIG = {
           background and schedule preferences you share solely to provide curriculum details, consultation guidance, and
           fee/EMI information via WhatsApp, phone, SMS, or email. This page uses Google, Meta, and Microsoft Clarity
           tags to measure campaign performance. We never sell your personal data to third parties. To update or opt out
-          of communications at any time, call <a href="tel:+919342837194">+91 93428 37194</a> or visit <a
+          of communications at any time, call <a href="tel:+919342258744">+91 93422 58744</a> or visit <a
             href="https://brandmonkacademy.com/">brandmonkacademy.com</a>.</p>
       </details>
     </div>
@@ -7017,11 +7209,11 @@ window.BMA_CONFIG = {
     <div class="bma-dialog-in">
       <button class="bma-dialog-close" type="button" data-dialog-close aria-label="Close contact dialog">×</button>
       <h2 id="contact-modal-title">Speak with a Program Advisor</h2>
-      <p>Discuss the 3-month AI-Integrated Data Science curriculum, 4–5 project experiences, Weekday/Weekend schedules,
+      <p>Discuss the 3-month AI-Integrated Data Science curriculum, 2–3 project experiences, Weekday/Weekend schedules,
         and payment or Bajaj Finance EMI options.</p>
-      <p><strong>Call:</strong> <a href="tel:+919342837194">+91 93428 37194</a> (Mon–Sat, 9 AM – 8 PM IST)</p>
+      <p><strong>Call:</strong> <a href="tel:+919342258744">+91 93422 58744</a> (Mon–Sat, 9 AM – 8 PM IST)</p>
       <p><strong>WhatsApp:</strong> <a
-          href="https://wa.me/919342837194?text=Hi%20Brand%20Monk%20Academy%2C%20I%20want%20details%20about%20the%203-Month%20AI-Integrated%20Data%20Science%20Program."
+          href="https://wa.me/919342258744?text=Hi%20Brand%20Monk%20Academy%2C%20I%20want%20details%20about%20the%203-Month%20AI-Integrated%20Data%20Science%20Program."
           rel="noopener noreferrer" target="_blank">Chat with Admissions on WhatsApp →</a></p>
     </div>
   </dialog>
@@ -7237,7 +7429,7 @@ window.BMA_CONFIG = {
 
           if (waLink) {
             var msg = 'Hi, I am ' + nameVal + '. Please share details for the 3-month AI-Integrated Data Science Program.';
-            waLink.href = 'https://wa.me/919342837194?text=' + encodeURIComponent(msg);
+            waLink.href = 'https://wa.me/919342258744?text=' + encodeURIComponent(msg);
           }
 
           if (!BMA.submitLead) {
