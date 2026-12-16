@@ -72,7 +72,7 @@
         <h1 id="ty-title">Your Free 1:1 Data Science Consultation Is Reserved.</h1>
         <p class="ty-intro" id="ty-sub">Your free 1:1 consultation for the 3-month AI Integrated Data Science Program has been reserved. Our program advisor will contact you through WhatsApp to share the program details.</p>
         <div class="ty-actions">
-          <a class="wm-btn ty-community" id="ty-community" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Brochure &amp; Syllabus on Whatsapp</a>
+          <a class="wm-btn ty-brochure" id="ty-brochure" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Brochure &amp; Syllabus on Whatsapp</a>
           <!-- <a class="wm-btn ty-brochure" id="ty-brochure" href="https://wa.me/919342258744" target="_blank" rel="noopener noreferrer">Get Program Brochure &amp; Syllabus on WhatsApp</a> -->
           <a class="wm-btn ty-call" href="tel:+919342258744">Call +91 93422 58744</a>
         </div>
@@ -108,8 +108,10 @@
       communityMsg = 'Hi, I am ' + name + '. Please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
       brochureMsg = 'Hi, I am ' + name + '. Please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
     }
-    document.getElementById('ty-community').href = wa + encodeURIComponent(communityMsg);
-    document.getElementById('ty-brochure').href = wa + encodeURIComponent(brochureMsg);
+    var communityBtn = document.getElementById('ty-community');
+    var brochureBtn = document.getElementById('ty-brochure');
+    if (communityBtn) communityBtn.href = wa + encodeURIComponent(communityMsg);
+    if (brochureBtn) brochureBtn.href = wa + encodeURIComponent(brochureMsg);
 
     if (lead && lead.leadId && window.BMA && window.BMA.trackLead) window.BMA.trackLead(lead);
     if (window.BMA && window.BMA.flushPendingLeads) window.BMA.flushPendingLeads();

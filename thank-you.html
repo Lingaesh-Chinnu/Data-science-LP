@@ -100,15 +100,17 @@
 
     var name = lead && lead.name ? String(lead.name).trim() : '';
     var first = name ? name.split(/\s+/)[0] : '';
-    var communityMsg = 'Hi, please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
-    var brochureMsg = 'Hi, please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
+    var communityMsg = 'Hi, please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
+    var brochureMsg = 'Hi, please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
     if (first) {
       document.getElementById('ty-title').textContent = 'Thanks, ' + first + '! Your Free 1:1 Data Science Consultation Is Reserved.';
-      communityMsg = 'Hi, I am ' + name + '. Please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
-      brochureMsg = 'Hi, I am ' + name + '. Please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
+      communityMsg = 'Hi, I am ' + name + '. Please share the brochure and syllabus for the 3-month AI Integrated Data Science Program.';
+      brochureMsg = 'Hi, I am ' + name + '. please send me the official WhatsApp community invite for the AI Integrated Data Science Program.';
     }
-    document.getElementById('ty-community').href = wa + encodeURIComponent(communityMsg);
-    document.getElementById('ty-brochure').href = wa + encodeURIComponent(brochureMsg);
+    var communityBtn = document.getElementById('ty-community');
+    var brochureBtn = document.getElementById('ty-brochure');
+    if (communityBtn) communityBtn.href = wa + encodeURIComponent(communityMsg);
+    if (brochureBtn) brochureBtn.href = wa + encodeURIComponent(brochureMsg);
 
     if (lead && lead.leadId && window.BMA && window.BMA.trackLead) window.BMA.trackLead(lead);
     if (window.BMA && window.BMA.flushPendingLeads) window.BMA.flushPendingLeads();
